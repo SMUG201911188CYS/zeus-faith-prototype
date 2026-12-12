@@ -1,0 +1,62 @@
+[
+ {
+  "FaithSanctuaryID": 1,
+  "FaithSanctuaryGroupID": 1,
+  "FaithSanctuaryCellIndex": 1
+ },
+ {
+  "FaithSanctuaryID": 2,
+  "FaithSanctuaryGroupID": 1,
+  "FaithSanctuaryCellIndex": 7
+ },
+ {
+  "FaithSanctuaryID": 3,
+  "FaithSanctuaryGroupID": 1,
+  "FaithSanctuaryCellIndex": 18
+ },
+ {
+  "FaithSanctuaryID": 4,
+  "FaithSanctuaryGroupID": 1,
+  "FaithSanctuaryCellIndex": 36
+ },
+ {
+  "FaithSanctuaryID": 5,
+  "FaithSanctuaryGroupID": 2,
+  "FaithSanctuaryCellIndex": 1
+ },
+ {
+  "FaithSanctuaryID": 6,
+  "FaithSanctuaryGroupID": 2,
+  "FaithSanctuaryCellIndex": 7
+ },
+ {
+  "FaithSanctuaryID": 7,
+  "FaithSanctuaryGroupID": 2,
+  "FaithSanctuaryCellIndex": 18
+ },
+ {
+  "FaithSanctuaryID": 8,
+  "FaithSanctuaryGroupID": 2,
+  "FaithSanctuaryCellIndex": 36
+ },
+ {
+  "FaithSanctuaryID": 9,
+  "FaithSanctuaryGroupID": 3,
+  "FaithSanctuaryCellIndex": 1
+ },
+ {
+  "FaithSanctuaryID": 10,
+  "FaithSanctuaryGroupID": 3,
+  "FaithSanctuaryCellIndex": 7
+ },
+ {
+  "FaithSanctuaryID": 11,
+  "FaithSanctuaryGroupID": 3,
+  "FaithSanctuaryCellIndex": 18
+ },
+ {
+  "FaithSanctuaryID": 12,
+  "FaithSanctuaryGroupID": 3,
+  "FaithSanctuaryCellIndex": 36
+ }
+]

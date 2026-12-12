@@ -1,0 +1,98 @@
+[
+ {
+  "ResourceID": "card_1",
+  "ResourceType": "Image",
+  "Path": "art/regions-v1.png#0",
+  "Description": "v48 지역 카드 그림 왼쪽"
+ },
+ {
+  "ResourceID": "card_2",
+  "ResourceType": "Image",
+  "Path": "art/regions-v1.png#50",
+  "Description": "v48 지역 카드 그림 가운데"
+ },
+ {
+  "ResourceID": "card_3",
+  "ResourceType": "Image",
+  "Path": "art/regions-v1.png#100",
+  "Description": "v48 지역 카드 그림 오른쪽"
+ },
+ {
+  "ResourceID": "board",
+  "ResourceType": "Image",
+  "Path": "art/map.png",
+  "Description": "v48 보드 바탕 그림"
+ },
+ {
+  "ResourceID": "rune_Zeus",
+  "ResourceType": "Image",
+  "Path": "art/문양/제우스.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Poseidon",
+  "ResourceType": "Image",
+  "Path": "art/문양/포세이돈.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Athena",
+  "ResourceType": "Image",
+  "Path": "art/문양/아테나.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Ares",
+  "ResourceType": "Image",
+  "Path": "art/문양/아레스.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Hera",
+  "ResourceType": "Image",
+  "Path": "art/문양/헤라.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Apollo",
+  "ResourceType": "Image",
+  "Path": "art/문양/아폴론.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Demeter",
+  "ResourceType": "Image",
+  "Path": "art/문양/데메테르.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Artemis",
+  "ResourceType": "Image",
+  "Path": "art/문양/아르테미스.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Aphrodite",
+  "ResourceType": "Image",
+  "Path": "art/문양/아프로디테.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Hephaestus",
+  "ResourceType": "Image",
+  "Path": "art/문양/헤파이스토스.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Hermes",
+  "ResourceType": "Image",
+  "Path": "art/문양/헤르메스.svg",
+  "Description": "v48 신 문양"
+ },
+ {
+  "ResourceID": "rune_Dionysus",
+  "ResourceType": "Image",
+  "Path": "art/문양/디오니소스.svg",
+  "Description": "v48 신 문양"
+ }
+]

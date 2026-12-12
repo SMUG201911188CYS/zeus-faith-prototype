@@ -1,0 +1,26 @@
+[
+ {
+  "FaithID": 1,
+  "NameStringID": "FAITH_TITLE_BOARD_1",
+  "CardImageResource": "card_1",
+  "BoardImageResource": "board",
+  "FaithStatGroupID": 1,
+  "FaithSanctuaryGroupID": 1
+ },
+ {
+  "FaithID": 2,
+  "NameStringID": "FAITH_TITLE_BOARD_2",
+  "CardImageResource": "card_2",
+  "BoardImageResource": "board",
+  "FaithStatGroupID": 2,
+  "FaithSanctuaryGroupID": 2
+ },
+ {
+  "FaithID": 3,
+  "NameStringID": "FAITH_TITLE_BOARD_3",
+  "CardImageResource": "card_3",
+  "BoardImageResource": "board",
+  "FaithStatGroupID": 3,
+  "FaithSanctuaryGroupID": 3
+ }
+]

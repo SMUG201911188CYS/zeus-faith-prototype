@@ -1,0 +1,32 @@
+[
+ {
+  "WalletSet": "Default",
+  "CurrencyID": 1,
+  "Amount": 1234567
+ },
+ {
+  "WalletSet": "Default",
+  "CurrencyID": 2,
+  "Amount": 3000
+ },
+ {
+  "WalletSet": "Default",
+  "CurrencyID": 301,
+  "Amount": 100
+ },
+ {
+  "WalletSet": "Short",
+  "CurrencyID": 1,
+  "Amount": 1234567
+ },
+ {
+  "WalletSet": "Short",
+  "CurrencyID": 2,
+  "Amount": 200
+ },
+ {
+  "WalletSet": "Short",
+  "CurrencyID": 301,
+  "Amount": 3
+ }
+]

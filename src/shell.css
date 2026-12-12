@@ -1,0 +1,132 @@
+/* The frame stays quiet so the game screen carries the colour. Gold comes from the game's own trim. */
+:root { --ink: #15191b; --panel: #1c2225; --rule: #333c40; --text: #d6cfbd; --muted: #8e8b81; --gold: #c9a35d; }
+body { background: var(--ink); }
+/* Absolute, so body's overflow clip cannot cut the stage when it sits below the bar. */
+#screen { position: absolute; }
+.shellBar, .shellSide { position: fixed; z-index: 30; font: 500 14px/1.4 FaithKR, "Noto Sans KR", sans-serif; color: var(--text); }
+.shellBar { inset: 0 0 auto 0; height: 52px; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 16px 0 20px; background: var(--panel); border-bottom: 1px solid var(--rule); }
+.shellBar h1 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -.01em; }
+.shellBar h1 span { color: var(--muted); font-weight: 500; margin-left: 4px; }
+.shellTools { display: flex; gap: 8px; }
+.shellSide { top: 52px; right: 0; bottom: 0; width: 248px; overflow: auto; padding: 14px 14px 24px;
+  background: var(--panel); border-left: 1px solid var(--rule); }
+.shellSide section + section { margin-top: 18px; }
+.shellSide h2 { margin: 0 0 6px; font-size: 12px; font-weight: 500; color: var(--muted); }
+.shellSide button { display: block; width: 100%; text-align: left; margin-top: 4px; }
+.shellBar button, .shellSide button, .shellClose, .dataList button {
+  font: inherit; color: var(--text); background: transparent; border: 1px solid var(--rule); border-radius: 4px;
+  padding: 7px 12px; cursor: pointer; }
+.shellBar button:hover, .shellSide button:hover, .shellClose:hover, .dataList button:hover { border-color: #56636a; background: #232b2f; }
+.shellSide button[aria-current], .dataList button[aria-current] { border-color: var(--gold); color: #f0e2c0; background: #2a2a23; }
+:is(.shellBar, .shellSide, .shellLayer) button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.shellLayer { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; background: #0b0e10b8;
+  font: 500 14px/1.45 FaithKR, "Noto Sans KR", sans-serif; color: var(--text); word-break: keep-all; }
+.shellWindow { width: min(760px, 92vw); max-height: 86vh; display: flex; flex-direction: column;
+  background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 18px 50px #0009; }
+.shellWindow.wide { width: min(1320px, 96vw); height: 86vh; }
+.shellHead { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--rule); }
+.shellHead h2 { margin: 0; font-size: 16px; }
+.shellBody { padding: 14px 16px 16px; overflow: auto; min-height: 0; flex: 1; }
+.dataView { display: grid; grid-template-columns: 236px 1fr; gap: 16px; height: 100%; min-height: 0; }
+.dataList { overflow: auto; }
+.dataList h3 { margin: 0 0 6px; font-size: 12px; font-weight: 500; color: var(--muted); }
+.dataList section + section { margin-top: 16px; }
+.dataList button { display: flex; justify-content: space-between; width: 100%; margin-top: 4px; padding: 6px 10px; }
+.dataList button span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.dataTable { display: flex; flex-direction: column; min-height: 0; }
+.dataTable h3 { margin: 0 0 8px; font-size: 18px; }
+.dataTable dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; margin: 0 0 12px; }
+.dataTable dt { color: var(--muted); }
+.dataTable dd { margin: 0; }
+.tableWrap { overflow: auto; min-height: 0; flex: 1; border: 1px solid var(--rule); border-radius: 4px; }
+.shellLayer table { border-collapse: collapse; width: 100%; font-size: 13px; white-space: nowrap; }
+.shellLayer th, .shellLayer td { padding: 6px 10px; border-bottom: 1px solid #2a3235; text-align: left; }
+.shellLayer thead th, table.prob tr:first-child th { position: sticky; top: 0; background: #262e31; color: #e9d9b2; font-weight: 600; }
+.shellLayer td.n { text-align: right; font-variant-numeric: tabular-nums; }
+table.prob .sum td { color: var(--gold); border-top: 1px solid var(--rule); }
+
+/* In-game additions, sized for the 1920 × 1080 stage */
+#screen .price.short .num { color: #e0553f; }
+#toast { position: absolute; left: 50%; top: 152px; z-index: 20; transform: translateX(-50%); min-width: 520px;
+  padding: 12px 28px; text-align: center; font-size: 24px; color: #eee; pointer-events: none; opacity: 0;
+  background: linear-gradient(90deg, #292929e8, #111e, #292929e8); transition: opacity .18s; }
+#toast.show { opacity: 1; }
+#screen .prob { cursor: pointer; }
+
+/* 설명 모드: deck callout style (red dashed box, white numbered label) over the live screen */
+.shellModes { display: flex; margin-left: auto; margin-right: 16px; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+.shellBar .shellModes button { border: 0; border-radius: 0; padding: 7px 16px; }
+.shellBar .shellModes button[aria-pressed="true"] { background: #2a2a23; color: #f0e2c0; box-shadow: inset 0 -2px var(--gold); }
+body[data-mode="explain"] .shellSide { width: clamp(270px, 30vw, 420px); }
+.explainPanel { display: none; }
+body[data-mode="explain"] .explainPanel { display: block; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rule); word-break: keep-all; }
+.explainPages { display: flex; gap: 4px; flex-wrap: wrap; }
+.explainPanel .explainPages button { width: auto; margin: 0; padding: 4px 10px; font-variant-numeric: tabular-nums; }
+.explainPanel .explainPages button[aria-current] { border-color: #E24B4A; color: #fff; background: #3a2424; }
+.explainPanel h3 { margin: 12px 0 8px; font-size: 15px; }
+.explainPanel ol { list-style: none; margin: 0; padding: 0; }
+.explainPanel li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; padding: 9px 6px; border-bottom: 1px solid #2a3235; border-radius: 3px; }
+.explainPanel li.focus { background: #2b2222; }
+.explainPanel li.absent { opacity: .45; }
+.explainPanel li > b { display: grid; place-items: center; width: 24px; height: 24px; background: #fff; color: #1A1612;
+  border: 2px solid #E24B4A; font-size: 13px; font-variant-numeric: tabular-nums; }
+.explainPanel strong { display: block; margin-bottom: 3px; }
+.explainPanel p { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: 13px; line-height: 1.5; }
+.explainPanel .ref { color: var(--muted); }
+.explainLayer { position: fixed; inset: 0; z-index: 25; pointer-events: none; }
+.explainBox { position: absolute; border: 2px dashed #E24B4A; border-radius: 2px; }
+.explainBox.focus { border-style: solid; border-width: 3px; background: #e24b4a1f; }
+.explainNo { position: absolute; min-width: 24px; height: 24px; padding: 0 5px; display: grid; place-items: center;
+  background: #fff; color: #1A1612; border: 2px solid #E24B4A; font: 700 13px/1 FaithKR, "Noto Sans KR", sans-serif; }
+.explainNo.focus { background: #E24B4A; color: #fff; }
+
+/* 진행 예시: the deck's six steps beside the screen. Only the current one is lit and says what to press. */
+.shellSide { width: clamp(290px, 20vw, 380px); word-break: keep-all; }
+.demo h2 { font-size: 18px; font-weight: 700; color: var(--text); margin: 0 0 2px; }
+.demoLead { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+.demo ol { list-style: none; margin: 0; padding: 0; }
+.demo li { border-left: 3px solid var(--rule); padding: 0 0 2px 4px; }
+.demo li.done { border-left-color: #7d6a43; }
+.demo li[aria-current] { border-left-color: var(--gold); background: #2a2a23; padding-bottom: 10px; }
+.shellSide .demo button { display: grid; grid-template-columns: 20px 1fr; gap: 8px; margin: 0; padding: 8px; border: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.demo button > span > span { display: block; }
+.demo button b { font-size: 15px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.shellSide .demo li.done button b { color: var(--gold); }
+.shellSide .demo li[aria-current] button { color: var(--text); }
+.shellSide .demo li[aria-current] button b { color: #f6dc95; }
+.demoDo { margin: 2px 10px 0 36px; padding: 7px 10px; border: 2px solid #f6dc95; border-radius: 6px; color: #f6dc95; font-weight: 700; }
+.demoNote { margin: 0 10px 6px 36px; color: var(--muted); font-size: 12px; }
+.demo li:not([aria-current]) .demoNote { display: none; }
+.cases { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.cases summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+.cases summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.shellSide .cases section { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+.shellSide .cases section h2 { width: 100%; margin: 0; }
+.shellSide .cases section button { width: auto; margin: 0; padding: 4px 9px; font-size: 13px; }
+body[data-mode="explain"] .shellSide section.demo { display: none; }
+body[data-mode="explain"] .cases { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* The ring on the one thing to press. No text on the game screen, nothing dimmed or blocked. */
+.tourRing { position: fixed; z-index: 40; pointer-events: none; border: 3px solid #f6dc95; border-radius: 10px;
+  box-shadow: 0 0 0 2px #2a1d0cd9, inset 0 0 0 2px #2a1d0cd9, 0 0 22px 6px #f1d58f73; animation: tourPulse 1.6s ease-in-out infinite; }
+@keyframes tourPulse { 50% { box-shadow: 0 0 0 2px #2a1d0cd9, inset 0 0 0 2px #2a1d0cd9, 0 0 36px 12px #f1d58f45; } }
+@media (prefers-reduced-motion: reduce) { .tourRing { animation: none; } }
+/* Long press, one 3s loop shared by finger and gauge: the finger comes straight down (big → small, as if nearing the
+   screen), stays pressed while the gauge fills round the land, then lifts. */
+.tourHand { position: fixed; z-index: 41; pointer-events: none; width: 64px; height: 64px; transform-origin: 25px 8px;
+  animation: tourPress 3s ease-in-out infinite; }
+@keyframes tourPress {
+  0% { transform: translateY(-46px) scale(1.25); opacity: 0; } 8% { opacity: 1; }
+  20%, 84% { transform: translateY(0) scale(.88); opacity: 1; }
+  94% { transform: translateY(-46px) scale(1.25); opacity: 1; } 100% { transform: translateY(-46px) scale(1.25); opacity: 0; } }
+.tourGauge { position: fixed; z-index: 40; pointer-events: none; }
+.tourGauge svg { width: 100%; height: 100%; transform: rotate(-90deg); overflow: visible; }
+.tourGauge circle { fill: none; stroke-width: 9; }
+.tourGauge circle:first-child { stroke: #1a1612b3; }
+.tourGauge circle:last-child { stroke: #f6dc95; stroke-linecap: round; stroke-dasharray: 100; animation: tourFill 3s linear infinite; }
+@keyframes tourFill { 0%, 20% { stroke-dashoffset: 100; } 80% { stroke-dashoffset: 0; } 92% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+/* Reduced motion: the gauge still fills (it is the instruction), the finger only presses in place, no travel. */
+@media (prefers-reduced-motion: reduce) { .tourHand { animation-name: tourPressInPlace; } }
+@keyframes tourPressInPlace { 0%, 14% { transform: scale(1.08); } 20%, 84% { transform: scale(.88); } 94%, 100% { transform: scale(1.08); } }

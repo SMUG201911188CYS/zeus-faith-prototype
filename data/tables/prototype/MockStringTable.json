@@ -1,0 +1,27 @@
+[
+ {
+  "ID": "COMMON_BTN_BACK",
+  "KOR": "뒤로",
+  "Note": "버튼 읽기 이름"
+ },
+ {
+  "ID": "COMMON_BTN_CLOSE",
+  "KOR": "닫기",
+  "Note": "버튼 읽기 이름"
+ },
+ {
+  "ID": "FAITH_TITLE_BOARD_1",
+  "KOR": "{지역 이름 1}",
+  "Note": "지역 이름 미정"
+ },
+ {
+  "ID": "FAITH_TITLE_BOARD_2",
+  "KOR": "{지역 이름 2}",
+  "Note": "지역 이름 미정"
+ },
+ {
+  "ID": "FAITH_TITLE_BOARD_3",
+  "KOR": "{지역 이름 3}",
+  "Note": "지역 이름 미정"
+ }
+]

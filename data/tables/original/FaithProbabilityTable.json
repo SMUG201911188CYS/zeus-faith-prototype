@@ -1,0 +1,302 @@
+[
+ {
+  "GodType": "Zeus",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Poseidon",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Athena",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Ares",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Hera",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Apollo",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Demeter",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Artemis",
+  "Grade": "Common",
+  "Probability": 41667
+ },
+ {
+  "GodType": "Aphrodite",
+  "Grade": "Common",
+  "Probability": 41666
+ },
+ {
+  "GodType": "Hephaestus",
+  "Grade": "Common",
+  "Probability": 41666
+ },
+ {
+  "GodType": "Hermes",
+  "Grade": "Common",
+  "Probability": 41666
+ },
+ {
+  "GodType": "Dionysus",
+  "Grade": "Common",
+  "Probability": 41666
+ },
+ {
+  "GodType": "Zeus",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Poseidon",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Athena",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Ares",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Hera",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Apollo",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Demeter",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Artemis",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Aphrodite",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Hephaestus",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Hermes",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Dionysus",
+  "Grade": "Uncommon",
+  "Probability": 25000
+ },
+ {
+  "GodType": "Zeus",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Poseidon",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Athena",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Ares",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Hera",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Apollo",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Demeter",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Artemis",
+  "Grade": "Rare",
+  "Probability": 11667
+ },
+ {
+  "GodType": "Aphrodite",
+  "Grade": "Rare",
+  "Probability": 11666
+ },
+ {
+  "GodType": "Hephaestus",
+  "Grade": "Rare",
+  "Probability": 11666
+ },
+ {
+  "GodType": "Hermes",
+  "Grade": "Rare",
+  "Probability": 11666
+ },
+ {
+  "GodType": "Dionysus",
+  "Grade": "Rare",
+  "Probability": 11666
+ },
+ {
+  "GodType": "Zeus",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Poseidon",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Athena",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Ares",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Hera",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Apollo",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Demeter",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Artemis",
+  "Grade": "Epic",
+  "Probability": 4167
+ },
+ {
+  "GodType": "Aphrodite",
+  "Grade": "Epic",
+  "Probability": 4166
+ },
+ {
+  "GodType": "Hephaestus",
+  "Grade": "Epic",
+  "Probability": 4166
+ },
+ {
+  "GodType": "Hermes",
+  "Grade": "Epic",
+  "Probability": 4166
+ },
+ {
+  "GodType": "Dionysus",
+  "Grade": "Epic",
+  "Probability": 4166
+ },
+ {
+  "GodType": "Zeus",
+  "Grade": "Legendary",
+  "Probability": 834
+ },
+ {
+  "GodType": "Poseidon",
+  "Grade": "Legendary",
+  "Probability": 834
+ },
+ {
+  "GodType": "Athena",
+  "Grade": "Legendary",
+  "Probability": 834
+ },
+ {
+  "GodType": "Ares",
+  "Grade": "Legendary",
+  "Probability": 834
+ },
+ {
+  "GodType": "Hera",
+  "Grade": "Legendary",
+  "Probability": 833
+ },
+ {
+  "GodType": "Apollo",
+  "Grade": "Legendary",
+  "Probability": 833
+ },
+ {
+  "GodType": "Demeter",
+  "Grade": "Legendary",
+  "Probability": 833
+ },
+ {
+  "GodType": "Artemis",
+  "Grade": "Legendary",
+  "Probability": 833
+ },
+ {
+  "GodType": "Aphrodite",
+  "Grade": "Legendary",
+  "Probability": 833
+ },
+ {
+  "GodType": "Hephaestus",
+  "Grade": "Legendary",
+  "Probability": 833
+ },
+ {
+  "GodType": "Hermes",
+  "Grade": "Legendary",
+  "Probability": 833
+ },
+ {
+  "GodType": "Dionysus",
+  "Grade": "Legendary",
+  "Probability": 833
+ }
+]

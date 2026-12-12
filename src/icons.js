@@ -1,0 +1,42 @@
+const metal=`<linearGradient id="ivory" x1=".15" y1="0" x2=".72" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4cf"/><stop offset=".29" stop-color="#e6d4ae"/><stop offset=".53" stop-color="#b6a07f"/><stop offset=".65" stop-color="#ecdbb5"/><stop offset="1" stop-color="#91806a"/></linearGradient>`;
+const shapes={
+ back:'<g fill="none" stroke="url(#ivory)" stroke-width="2.8" stroke-linejoin="miter"><path d="M17 13l4-4-4-4L2 20l15 15 4-4-4-4-2 2M6 16l8 8m-7 1 6-6h15"/><path d="m27 20 4-4 4 4-4 4z" stroke-width="2"/></g>',
+ close:'<path d="M1.7 2h7l23 28.2 2-3.4 3.7 3v7.3h-7L7 8.3 5.5 12l-3.8-3zm35.3 0h-7L7.3 30.2l-2.1-3.4-3.5 3v7.3h7l22.8-28.8L33 12l4-3z" fill="url(#ivory)"/><path d="m4 5 2 .1-1 2zm29.1 0h2l-1 2zm-29 28 2 1-2 .7zm29.3.3 1.8-.8.1 2z" fill="#463b2d" stroke="none"/>',
+ return:'<path d="M1 15 14 5v7h24v20H18V21h10l-5 5h9v-9H14v7z"/><path d="m4 15 8-6v4h24" fill="none" stroke="#f0e4ce" stroke-width=".8"/>',
+ compass:'<g fill="none" stroke="url(#ivory)"><path d="M5 27c-6 9 22 15 31 4 2-3 0-5-2-6 8 10-19 14-27 7-2-1-3-3-2-5Z" stroke-width=".9"/><path d="M10 25c-6 9 19 12 22 2" stroke-width="1.1"/></g><path d="m20 0 2.6 11 6.5-3.7-3.6 7.1L37 17l-11.5 2.7 3.4 7-6.1-4.6L20 34l-2.5-12-6.7 4.3 3.9-7L2 17l12.5-2.4-3.9-7.4 6.9 4z"/><path d="m20 2 .1 14.7 2.1-4.7zm15 15.1H20l4.7 2zm-15 13.4V17l-2.3 4.3zM4.6 17H20l-4.5-2zM13 10l6.8 6.6-3.4-5zm14.2 14.1L20 17l4.2 3.3z" fill="#6b6253" stroke="none"/>',
+ temple:'<path d="M2 14 20 3l18 11v2H2zM4 33h32v3H4zM1 37h38v2H1zM7 18h5v14H7zm10 0h6v14h-6zm11 0h5v14h-5z"/><path d="m9 12 11-6 11 6z" fill="#685944"/>',
+ shrine:'<path d="M1 16 20 3l19 13-2.5 2-16.5-10-16.5 10z M4 32h32v2H4zM1.5 35h37v3h-37z"/><path d="M9 18h5l-.8 2-.4 10H9.7l-.5-10zM26 18h5l-.7 2-.4 10h-3.2l-.3-10z"/><path d="M7 17h9v2H7zm17 0h9v2h-9zM8 30h7v1.6H8zm17 0h7v1.6h-7z"/><path d="M18 28q-5-4 .4-9-.1 2 1.2 2.6 3.1-4.5 1.8-7.5 7.4 6.6 1.2 13.5 1.6-4.5-.6-6.3-.1 3.7-4 6.7z"/><path d="M16 28h9l-2 2h-5z M19 30h3v2h-3z"/><path d="m8 14 12-8 12 8m-21 7v7m18-7v7" fill="none" stroke="#655b4c" stroke-width=".8"/>',
+ lyre:'<path d="M6 3q9 0 6 10-7 14 1 19 7 5 14-1 6-6 0-18-3-10 6-10 4 4-1 6 11 25-8 28-7 3-15-3Q1 27 7 10 3 7 6 3zM10 10h20v3H10z"/><path d="M15 13v16m5-16v18m5-18v16" fill="none" stroke-width="1.5"/>',
+ lock:'<path d="M11 18v-5a9 9 0 1 1 18 0v5h4v18H7V18zm4 0h10v-5a5 5 0 1 0-10 0z" fill-rule="evenodd"/><path d="M20 23a2 2 0 1 0 0 4v4" fill="none" stroke="#473c2a" stroke-width="2.6"/>',
+ gem:'<path fill="#74b8d8" d="m3 13 7-8h20l7 8-17 20z"/><path fill="#d8f9fe" d="m3 13 7-8 4 8zm11 0 6-8 6 8z"/><path fill="#396c98" d="m3 13 11 1 6 19zm23 1 11-1-17 20z"/><path fill="#a5e1fc" d="M14 14h12l-6 19z"/>',
+ coin:'<ellipse cx="20" cy="20" rx="14" ry="16" fill="#b78e35" stroke="#eaca76" stroke-width="2"/><ellipse cx="19" cy="19" rx="10" ry="13" fill="#d5ad53" stroke="#735321"/><path fill="#8b672d" d="m19 8 5 5-1 5 4 5-5 1-1 6-5-2 1-6-3-5z"/>',
+ seed:'<path d="M20 36C5 33 2 20 5 12c12 1 20 11 15 24z" fill="#658b74"/><path d="M18 35C14 24 19 8 34 3c4 17-3 30-16 32z" fill="#b8cb9b" stroke="#f2dfaa"/><path d="m19 34 10-23m-10 23L9 18" fill="none" stroke="#625f43" stroke-width="1.7"/>',
+ scroll:'<path d="M8 4h24q7 0 5 8h-7v17q0 7-8 7H8q-7 0-6-9h7V12Q6 8 8 4z" fill="#c9b699"/><path d="M9 4q8 0 6 8H9m-5 15h17q-2 7 4 8m-9-18h9m-9 4h8" fill="none" stroke="#665039" stroke-width="1.8"/>',
+ sword:'<path d="m31 2 5 1-1 7-18 18-4-4zM9 19l13 13-3 3L6 22zM13 28l2 2-7 8-4-4z"/><path d="M16 24 31 8" fill="none" stroke="#685c4a"/>',
+ shield:'<path d="m20 2 15 6-2 15q-4 10-13 15Q6 31 5 21L4 8zm0 5L9 11l2 11q2 6 9 11 8-6 10-13l1-9z" fill-rule="evenodd"/><path d="m20 10 2.3 7 7.7-.2-6.2 4.8 2.2 7-6-4.5-6 4.5 2.2-7-6-4.8h7.5z"/>',
+ star:'<path d="m20 1 4 12 11-7-6 12 11 2-11 4 6 11-12-6-3 11-4-11-11 6 6-12-11-3 11-4L5 5l12 7z"/><circle cx="20" cy="20" r="6" fill="#695947"/>',
+ book:'<path d="M1 7q11-5 18 2v25Q12 28 1 31zm38 0q-11-5-18 2v25q7-6 18-3z"/><path d="m5 12 9 1m-9 4 9 1m11-5 9-2m-9 6 9-2" fill="none" stroke="#655744"/>',
+ helm:'<path d="M6 25Q5 6 22 4q12 1 15 15l-8-3-2 12-7 9-2-15-7-3 1 13z"/><path d="M7 16C3 3 19-1 28 4L14 9z"/><path d="m17 15 12-1-8 6z" fill="#504638"/>',
+ chest:'<path d="M3 12q17-15 34 0v6H3zm0 9h34v14H3z"/><path d="M10 10v23m19-23v23" fill="none" stroke="#5f513e" stroke-width="3"/><path d="m17 17 6 0v8h-6z"/>',
+ ring:'<circle cx="20" cy="21" r="15" fill="none" stroke-width="3"/><ellipse cx="20" cy="21" rx="7" ry="15" fill="none" stroke-width="1.5"/><path d="M4 21h32M20 3v34M8 10l24 21M8 31l24-21" fill="none" stroke-width="1.4"/>',
+ bag:'<path d="m11 3 9 3 8-3-4 10q18 13 9 22-12 4-26-1-7-8 9-21z"/><path d="M13 13h14M20 18v12m-4-9q8-4 9 0m-10 6q6 4 10 0" fill="none" stroke="#5f503b" stroke-width="2"/>',
+ scale:'<path d="M18 5h4v27l8 3v2H10v-2l8-3zM3 11l17-4 17 4v2L20 11 3 14z"/><path d="m8 13-6 13h12zm24 0-6 13h12z" fill="none" stroke-width="1.4"/><path d="M1 26h14q-6 10-14 0zm24 0h14q-6 10-14 0z"/>',
+ leaf:'<path d="M19 38V19Q8 16 7 6q12 0 13 12Q21 5 35 2q0 16-13 19v6q5-8 15-8-1 12-15 13l-1 6zM17 32Q5 32 2 20q12-1 15 12z"/>',
+ fire:'<path d="M18 1q15 10 7 21 6-1 7-9 12 17-3 23-18 8-23-6-3-8 4-16 0 9 5 9-4-12 3-22z"/><path d="M20 34q-7-3 0-12-1 7 4 5 1 5-4 7z" fill="#645340"/>',
+ flag:'<path d="M6 3h3v31l7 2v2H1v-2l5-2zm5 1q8 3 14 0l11 3-6 6 3 7q-9-4-13-1l-9-1z"/>',
+ trophy:'<path d="M10 3h20v7h8v4q-1 9-12 11l-4 4v4l8 2v3H10v-3l8-2v-5l-5-4Q2 22 2 10h8zm0 10H5q1 6 7 8zm20 0-2 8q6-2 7-8z" fill-rule="evenodd"/>',
+ gear:'<path d="m16 2 8 0 1 5 4 2 5-2 4 7-4 3v5l4 4-4 7-5-2-4 2-1 5h-8l-1-5-4-2-5 2-4-7 4-4v-5l-4-3 4-7 5 2 4-2zM20 11a9 9 0 1 0 .01 0z" fill-rule="evenodd"/>',
+ gate:'<path d="M3 35V10h4V5h4v5h5V3h7v7h5V5h4v5h5v25H25V23a5 6 0 1 0-10 0v12z"/><path d="M5 16h6m18 0h6M5 21h5m20 0h5" fill="none" stroke="#71634c"/>',
+ mail:'<path d="M2 8h36v25H2z"/><path d="m3 10 17 13 17-13M3 31l11-12m22 12-11-12" fill="none" stroke="#5a503e" stroke-width="2"/>',
+ wings:'<path d="M19 16C12 12 5 11 1 3q-2 16 13 25l-7-2 9 7 4 5 3-6 11-7-8 3C37 19 40 14 39 3 32 12 27 11 21 16z"/><path d="m5 12 12 10M35 12 23 22m-9 3 5 4m4-3 6-4" fill="none" stroke="#77664a"/>',
+ flask:'<path d="M15 2h10v4h-2v7l12 18q2 7-6 7H11q-9 0-5-8l12-17V6h-3zm4 12-7 12h16l-7-12V6h-2z" fill-rule="evenodd"/>',
+ hammer:'<path d="m6 5 13-2 12 9-8 8-8-5-4 3-7-7zM20 20l5-5 13 17-5 5z"/>',
+ note:'<path d="M9 25V9l20-6v23q-3 9-12 6-5-6 8-10V11l-12 4v15q-4 8-12 4-3-7 8-9z"/>',
+ hourglass:'<path d="M6 2h28v4h-3q0 10-8 14 9 5 8 14h3v4H6v-4h3q0-9 8-14-8-5-8-14H6zm6 4q0 9 8 13 8-4 8-13zm8 16q-8 5-8 12h16q0-7-8-12z" fill-rule="evenodd"/>',
+ map:'<path d="m1 8 12-5 14 5 12-5v28l-12 6-14-5-12 5z"/><path d="M13 6v24m14-20v24M5 22q7-15 16-4t14-6" fill="none" stroke="#655944" stroke-width="1.5"/>',
+ power:'<path d="M18 1h4v20h-4zM12 7l2 3q-15 7-7 20 8 10 20 3 12-12-1-22l2-4q17 11 8 27-12 13-26 4Q-6 23 7 11z"/>',
+ lineage:'<path d="m8 3 20 3 4 5-4 24-22-4z" fill="#e8d5ae"/><path d="m12 6 14 2-3 20-14-2z" fill="#74654d"/><path d="m13 11 9 1m-10 3 8 1m-9 4 6 1" fill="none" stroke="#dfc78f" stroke-width="1.6"/><path d="m24 25 5-2 3 5-4 3-1 6-3-3-3 1 1-6z" fill="#b59a54"/>'
+};
+function icon(name,size=40,cls=''){
+return `<svg class="icon ${cls}" viewBox="0 0 40 40" width="${size}" height="${size}" aria-hidden="true"><g fill="url(#ivory)" stroke="#c7b99a" stroke-width=".43" stroke-linejoin="round">${shapes[name]||shapes.star}</g></svg>`;
+}

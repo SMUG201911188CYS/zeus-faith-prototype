@@ -1,0 +1,302 @@
+[
+ {
+  "ID": "FAITH_TITLE_MAIN",
+  "KOR": "신앙",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_TITLE_BOARD_{FaithID}",
+  "KOR": "{0}",
+  "Note": "{0} 지역 이름(FaithTable > NameStringID)"
+ },
+ {
+  "ID": "FAITH_LABEL_SANCTUARY",
+  "KOR": "잊힌 성소",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_CHECK_LOCK_ALL",
+  "KOR": "전체 전파 잠금",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_BTN_SELECT_AREA",
+  "KOR": "영역 선택",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_BTN_SPREAD",
+  "KOR": "전파",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_BTN_VIEW_ALL",
+  "KOR": "전체 보기",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_TITLE_APPLIED_EFFECT",
+  "KOR": "현재 적용 중인 효과",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_FORMAT_FAITH_POINT",
+  "KOR": "신앙 포인트 : {0}",
+  "Note": "{0} 해당 보드의 해당 신의 신앙 포인트"
+ },
+ {
+  "ID": "FAITH_FORMAT_LINKED",
+  "KOR": "이은 칸 : {0} / {1}",
+  "Note": "{0} 신앙 포인트 규칙에 따른 포인트 수치 / {1} 잊힌 성소 칸 수"
+ },
+ {
+  "ID": "FAITH_FORMAT_GRADE_POINT",
+  "KOR": "등급 포인트 : {0}",
+  "Note": "{0} 잊힌 성소 칸의 칸 포인트 합 (FaithGradeTable > GradeValue)"
+ },
+ {
+  "ID": "FAITH_TEXT_GUIDE_IDLE",
+  "KOR": "칸을 누르거나 끌어 영역을 선택할 수 있습니다.",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_TEXT_GUIDE_SELECTING",
+  "KOR": "이어진 칸을 최대 {0}곳까지 영역으로 선택할 수 있습니다.",
+  "Note": "{0} 영역 칸 수 (FaithConfigTable > MaxBundleCount)"
+ },
+ {
+  "ID": "FAITH_TEXT_GUIDE_FIX",
+  "KOR": "선택한 칸을 길게 눌러 고정할 수 있습니다.",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_TEXT_GUIDE_UNFIX",
+  "KOR": "고정한 칸을 길게 눌러 고정을 해제할 수 있습니다.",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_TEXT_GUIDE_FIX_MAX",
+  "KOR": "고정할 수 있는 칸의 최대치에 도달했습니다.",
+  "Note": ""
+ },
+ {
+  "ID": "FAITH_FORMAT_STEP_POINT",
+  "KOR": "{0} 포인트",
+  "Note": "{0} 단계 문턱 포인트 (FaithStatGroupTable > StepValue)"
+ },
+ {
+  "ID": "FAITH_FORMAT_GAUGE",
+  "KOR": "{0} / {1}",
+  "Note": "{0} 그 보드에서 그 신의 신앙 포인트 / {1} 다음 단계 문턱 포인트"
+ },
+ {
+  "ID": "FAITH_CHECK_SKIP_ANIM",
+  "KOR": "연출 생략하기",
+  "Note": ""
+ },
+ {
+  "ID": "COMMON_BTN_PROBABILITY",
+  "KOR": "확률 정보",
+  "Note": ""
+ },
+ {
+  "ID": "COMMON_BTN_TOTAL_EFFECT",
+  "KOR": "전체 효과",
+  "Note": ""
+ },
+ {
+  "ID": "COMMON_BTN_CANCEL",
+  "KOR": "취소",
+  "Note": ""
+ },
+ {
+  "ID": "COMMON_TOAST_NOT_ENOUGH",
+  "KOR": "재화가 부족합니다.",
+  "Note": ""
+ },
+ {
+  "ID": "COMMON_TEXT_NO_EFFECT",
+  "KOR": "적용중인 효과가 없습니다.",
+  "Note": ""
+ },
+ {
+  "ID": "COMMON_BTN_APPLIED_EFFECT",
+  "KOR": "적용 효과",
+  "Note": ""
+ },
+ {
+  "ID": "ITEM_NAME_FAITH_SEED",
+  "KOR": "신앙의 씨앗",
+  "Note": ""
+ },
+ {
+  "ID": "ENUM_God_Zeus",
+  "KOR": "제우스",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Poseidon",
+  "KOR": "포세이돈",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Athena",
+  "KOR": "아테나",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Ares",
+  "KOR": "아레스",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Hera",
+  "KOR": "헤라",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Apollo",
+  "KOR": "아폴론",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Demeter",
+  "KOR": "데메테르",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Artemis",
+  "KOR": "아르테미스",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Aphrodite",
+  "KOR": "아프로디테",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Hephaestus",
+  "KOR": "헤파이스토스",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Hermes",
+  "KOR": "헤르메스",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_God_Dionysus",
+  "KOR": "디오니소스",
+  "Note": "덱 12쪽 God Enum 설명"
+ },
+ {
+  "ID": "ENUM_FaithType_Sanctuary",
+  "KOR": "잊힌 성소",
+  "Note": "덱 12쪽 FaithType Enum 설명"
+ },
+ {
+  "ID": "ENUM_RARITY_Common",
+  "KOR": "일반",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_RARITY_Uncommon",
+  "KOR": "고급",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_RARITY_Rare",
+  "KOR": "희귀",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_RARITY_Epic",
+  "KOR": "영웅",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_RARITY_Legendary",
+  "KOR": "전설",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_Divinity",
+  "KOR": "신성력",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_WeaponAttack",
+  "KOR": "무기 공격력",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_Attack",
+  "KOR": "공격력",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_Defense",
+  "KOR": "방어력",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_Accuracy",
+  "KOR": "명중",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_Evasion",
+  "KOR": "회피",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_MaxHP",
+  "KOR": "최대 생명력",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_WeaponAmplification",
+  "KOR": "무기 증폭",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_MaxMP",
+  "KOR": "최대 마나",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_HPRegen",
+  "KOR": "생명력 재생",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_PotionRecovery",
+  "KOR": "물약 회복률",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_SkillReuse",
+  "KOR": "스킬 재사용",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_ManaEfficiency",
+  "KOR": "마나 소모 효율",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "ENUM_STATTYPE_PotionCapacity",
+  "KOR": "생명력 물약 소지 개수",
+  "Note": "기존 문구(장비 강화 프로토타입)"
+ },
+ {
+  "ID": "CURRENCY_1",
+  "KOR": "골드",
+  "Note": "기존 문구"
+ },
+ {
+  "ID": "CURRENCY_2",
+  "KOR": "다이아",
+  "Note": "기존 문구"
+ }
+]

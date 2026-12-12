@@ -1,0 +1,3026 @@
+[
+ {
+  "FaithStatID": 1,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Divinity",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 2,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAttack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 3,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Attack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 4,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Defense",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 5,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Accuracy",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 6,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Evasion",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 7,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "MaxHP",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 8,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAmplification",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 9,
+  "FaithStatGroupID": 1,
+  "FaithType": "Zeus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Divinity",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 10,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAttack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 11,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Attack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 12,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Defense",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 13,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Accuracy",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 14,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Evasion",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 15,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "MaxHP",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 16,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAmplification",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 17,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Divinity",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 18,
+  "FaithStatGroupID": 1,
+  "FaithType": "Poseidon",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAttack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 19,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Attack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 20,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Defense",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 21,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Accuracy",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 22,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Evasion",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 23,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "MaxHP",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 24,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAmplification",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 25,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Divinity",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 26,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAttack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 27,
+  "FaithStatGroupID": 1,
+  "FaithType": "Athena",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Attack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 28,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Defense",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 29,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Accuracy",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 30,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Evasion",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 31,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "MaxHP",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 32,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAmplification",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 33,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Divinity",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 34,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAttack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 35,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Attack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 36,
+  "FaithStatGroupID": 1,
+  "FaithType": "Ares",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Defense",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 37,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Accuracy",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 38,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Evasion",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 39,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "MaxHP",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 40,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "WeaponAmplification",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 41,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Divinity",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 42,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAttack",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 43,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Attack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 44,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Defense",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 45,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hera",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Accuracy",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 46,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Evasion",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 47,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "MaxHP",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 48,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "WeaponAmplification",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 49,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Divinity",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 50,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAttack",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 51,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Attack",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 52,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Defense",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 53,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Accuracy",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 54,
+  "FaithStatGroupID": 1,
+  "FaithType": "Apollo",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Evasion",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 55,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "MaxHP",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 56,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAmplification",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 57,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Divinity",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 58,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "WeaponAttack",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 59,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Attack",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 60,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Defense",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 61,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Accuracy",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 62,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Evasion",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 63,
+  "FaithStatGroupID": 1,
+  "FaithType": "Demeter",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "MaxHP",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 64,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAmplification",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 65,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Divinity",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 66,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "WeaponAttack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 67,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Attack",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 68,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Defense",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 69,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Accuracy",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 70,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Evasion",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 71,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "MaxHP",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 72,
+  "FaithStatGroupID": 1,
+  "FaithType": "Artemis",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAmplification",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 73,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Divinity",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 74,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAttack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 75,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Attack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 76,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Defense",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 77,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Accuracy",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 78,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Evasion",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 79,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "MaxHP",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 80,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAmplification",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 81,
+  "FaithStatGroupID": 1,
+  "FaithType": "Aphrodite",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Divinity",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 82,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAttack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 83,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Attack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 84,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Defense",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 85,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Accuracy",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 86,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Evasion",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 87,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "MaxHP",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 88,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAmplification",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 89,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Divinity",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 90,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hephaestus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAttack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 91,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Attack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 92,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Defense",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 93,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Accuracy",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 94,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Evasion",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 95,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "MaxHP",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 96,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAmplification",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 97,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Divinity",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 98,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAttack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 99,
+  "FaithStatGroupID": 1,
+  "FaithType": "Hermes",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Attack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 100,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Defense",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 101,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Accuracy",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 102,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Evasion",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 103,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "MaxHP",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 104,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAmplification",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 105,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Divinity",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 106,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAttack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 107,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Attack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 108,
+  "FaithStatGroupID": 1,
+  "FaithType": "Dionysus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Defense",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 109,
+  "FaithStatGroupID": 1,
+  "FaithType": "Sanctuary",
+  "StepLevel": 1,
+  "StepValue": 6,
+  "StatType": "Attack",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 110,
+  "FaithStatGroupID": 1,
+  "FaithType": "Sanctuary",
+  "StepLevel": 2,
+  "StepValue": 12,
+  "StatType": "Attack",
+  "StatValue": 100
+ },
+ {
+  "FaithStatID": 111,
+  "FaithStatGroupID": 1,
+  "FaithType": "Sanctuary",
+  "StepLevel": 3,
+  "StepValue": 18,
+  "StatType": "Attack",
+  "StatValue": 150
+ },
+ {
+  "FaithStatID": 112,
+  "FaithStatGroupID": 1,
+  "FaithType": "Sanctuary",
+  "StepLevel": 4,
+  "StepValue": 24,
+  "StatType": "Attack",
+  "StatValue": 200
+ },
+ {
+  "FaithStatID": 113,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Divinity",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 114,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAttack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 115,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Attack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 116,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Defense",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 117,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Accuracy",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 118,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Evasion",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 119,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "MaxHP",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 120,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAmplification",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 121,
+  "FaithStatGroupID": 2,
+  "FaithType": "Zeus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Divinity",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 122,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAttack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 123,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Attack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 124,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Defense",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 125,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Accuracy",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 126,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Evasion",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 127,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "MaxHP",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 128,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAmplification",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 129,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Divinity",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 130,
+  "FaithStatGroupID": 2,
+  "FaithType": "Poseidon",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAttack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 131,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Attack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 132,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Defense",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 133,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Accuracy",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 134,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Evasion",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 135,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "MaxHP",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 136,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAmplification",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 137,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Divinity",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 138,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAttack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 139,
+  "FaithStatGroupID": 2,
+  "FaithType": "Athena",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Attack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 140,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Defense",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 141,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Accuracy",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 142,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Evasion",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 143,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "MaxHP",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 144,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAmplification",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 145,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Divinity",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 146,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAttack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 147,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Attack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 148,
+  "FaithStatGroupID": 2,
+  "FaithType": "Ares",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Defense",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 149,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Accuracy",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 150,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Evasion",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 151,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "MaxHP",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 152,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "WeaponAmplification",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 153,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Divinity",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 154,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAttack",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 155,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Attack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 156,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Defense",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 157,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hera",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Accuracy",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 158,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Evasion",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 159,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "MaxHP",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 160,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "WeaponAmplification",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 161,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Divinity",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 162,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAttack",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 163,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Attack",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 164,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Defense",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 165,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Accuracy",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 166,
+  "FaithStatGroupID": 2,
+  "FaithType": "Apollo",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Evasion",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 167,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "MaxHP",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 168,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAmplification",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 169,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Divinity",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 170,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "WeaponAttack",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 171,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Attack",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 172,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Defense",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 173,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Accuracy",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 174,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Evasion",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 175,
+  "FaithStatGroupID": 2,
+  "FaithType": "Demeter",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "MaxHP",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 176,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAmplification",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 177,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Divinity",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 178,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "WeaponAttack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 179,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Attack",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 180,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Defense",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 181,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Accuracy",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 182,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Evasion",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 183,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "MaxHP",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 184,
+  "FaithStatGroupID": 2,
+  "FaithType": "Artemis",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAmplification",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 185,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Divinity",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 186,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAttack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 187,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Attack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 188,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Defense",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 189,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Accuracy",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 190,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Evasion",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 191,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "MaxHP",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 192,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAmplification",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 193,
+  "FaithStatGroupID": 2,
+  "FaithType": "Aphrodite",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Divinity",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 194,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAttack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 195,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Attack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 196,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Defense",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 197,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Accuracy",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 198,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Evasion",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 199,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "MaxHP",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 200,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAmplification",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 201,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Divinity",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 202,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hephaestus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAttack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 203,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Attack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 204,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Defense",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 205,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Accuracy",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 206,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Evasion",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 207,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "MaxHP",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 208,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAmplification",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 209,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Divinity",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 210,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAttack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 211,
+  "FaithStatGroupID": 2,
+  "FaithType": "Hermes",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Attack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 212,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Defense",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 213,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Accuracy",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 214,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Evasion",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 215,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "MaxHP",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 216,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAmplification",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 217,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Divinity",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 218,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAttack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 219,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Attack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 220,
+  "FaithStatGroupID": 2,
+  "FaithType": "Dionysus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Defense",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 221,
+  "FaithStatGroupID": 2,
+  "FaithType": "Sanctuary",
+  "StepLevel": 1,
+  "StepValue": 6,
+  "StatType": "Defense",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 222,
+  "FaithStatGroupID": 2,
+  "FaithType": "Sanctuary",
+  "StepLevel": 2,
+  "StepValue": 12,
+  "StatType": "Defense",
+  "StatValue": 100
+ },
+ {
+  "FaithStatID": 223,
+  "FaithStatGroupID": 2,
+  "FaithType": "Sanctuary",
+  "StepLevel": 3,
+  "StepValue": 18,
+  "StatType": "Defense",
+  "StatValue": 150
+ },
+ {
+  "FaithStatID": 224,
+  "FaithStatGroupID": 2,
+  "FaithType": "Sanctuary",
+  "StepLevel": 4,
+  "StepValue": 24,
+  "StatType": "Defense",
+  "StatValue": 200
+ },
+ {
+  "FaithStatID": 225,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Divinity",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 226,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAttack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 227,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Attack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 228,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Defense",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 229,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Accuracy",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 230,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Evasion",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 231,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "MaxHP",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 232,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAmplification",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 233,
+  "FaithStatGroupID": 3,
+  "FaithType": "Zeus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Divinity",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 234,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAttack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 235,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Attack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 236,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Defense",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 237,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Accuracy",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 238,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Evasion",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 239,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "MaxHP",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 240,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAmplification",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 241,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Divinity",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 242,
+  "FaithStatGroupID": 3,
+  "FaithType": "Poseidon",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAttack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 243,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Attack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 244,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Defense",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 245,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Accuracy",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 246,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Evasion",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 247,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "MaxHP",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 248,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAmplification",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 249,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Divinity",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 250,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAttack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 251,
+  "FaithStatGroupID": 3,
+  "FaithType": "Athena",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Attack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 252,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Defense",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 253,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Accuracy",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 254,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Evasion",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 255,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "MaxHP",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 256,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAmplification",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 257,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Divinity",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 258,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAttack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 259,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Attack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 260,
+  "FaithStatGroupID": 3,
+  "FaithType": "Ares",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Defense",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 261,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Accuracy",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 262,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Evasion",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 263,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "MaxHP",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 264,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "WeaponAmplification",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 265,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Divinity",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 266,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAttack",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 267,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Attack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 268,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Defense",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 269,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hera",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Accuracy",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 270,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Evasion",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 271,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "MaxHP",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 272,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "WeaponAmplification",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 273,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Divinity",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 274,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAttack",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 275,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Attack",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 276,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Defense",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 277,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Accuracy",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 278,
+  "FaithStatGroupID": 3,
+  "FaithType": "Apollo",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Evasion",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 279,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "MaxHP",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 280,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAmplification",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 281,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Divinity",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 282,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "WeaponAttack",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 283,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Attack",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 284,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Defense",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 285,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Accuracy",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 286,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Evasion",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 287,
+  "FaithStatGroupID": 3,
+  "FaithType": "Demeter",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "MaxHP",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 288,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAmplification",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 289,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Divinity",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 290,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "WeaponAttack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 291,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Attack",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 292,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Defense",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 293,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Accuracy",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 294,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Evasion",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 295,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "MaxHP",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 296,
+  "FaithStatGroupID": 3,
+  "FaithType": "Artemis",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAmplification",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 297,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Divinity",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 298,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "WeaponAttack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 299,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Attack",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 300,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Defense",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 301,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Accuracy",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 302,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Evasion",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 303,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "MaxHP",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 304,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAmplification",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 305,
+  "FaithStatGroupID": 3,
+  "FaithType": "Aphrodite",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Divinity",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 306,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "WeaponAttack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 307,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Attack",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 308,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Defense",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 309,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Accuracy",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 310,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "Evasion",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 311,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "MaxHP",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 312,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAmplification",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 313,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Divinity",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 314,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hephaestus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "WeaponAttack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 315,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Attack",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 316,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Defense",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 317,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Accuracy",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 318,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "Evasion",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 319,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "MaxHP",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 320,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "WeaponAmplification",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 321,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "Divinity",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 322,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "WeaponAttack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 323,
+  "FaithStatGroupID": 3,
+  "FaithType": "Hermes",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Attack",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 324,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 1,
+  "StepValue": 4,
+  "StatType": "Defense",
+  "StatValue": 10
+ },
+ {
+  "FaithStatID": 325,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 2,
+  "StepValue": 6,
+  "StatType": "Accuracy",
+  "StatValue": 20
+ },
+ {
+  "FaithStatID": 326,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 3,
+  "StepValue": 9,
+  "StatType": "Evasion",
+  "StatValue": 30
+ },
+ {
+  "FaithStatID": 327,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 4,
+  "StepValue": 12,
+  "StatType": "MaxHP",
+  "StatValue": 40
+ },
+ {
+  "FaithStatID": 328,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 5,
+  "StepValue": 15,
+  "StatType": "WeaponAmplification",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 329,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 6,
+  "StepValue": 18,
+  "StatType": "Divinity",
+  "StatValue": 60
+ },
+ {
+  "FaithStatID": 330,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 7,
+  "StepValue": 22,
+  "StatType": "WeaponAttack",
+  "StatValue": 70
+ },
+ {
+  "FaithStatID": 331,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 8,
+  "StepValue": 26,
+  "StatType": "Attack",
+  "StatValue": 80
+ },
+ {
+  "FaithStatID": 332,
+  "FaithStatGroupID": 3,
+  "FaithType": "Dionysus",
+  "StepLevel": 9,
+  "StepValue": 48,
+  "StatType": "Defense",
+  "StatValue": 90
+ },
+ {
+  "FaithStatID": 333,
+  "FaithStatGroupID": 3,
+  "FaithType": "Sanctuary",
+  "StepLevel": 1,
+  "StepValue": 6,
+  "StatType": "MaxHP",
+  "StatValue": 50
+ },
+ {
+  "FaithStatID": 334,
+  "FaithStatGroupID": 3,
+  "FaithType": "Sanctuary",
+  "StepLevel": 2,
+  "StepValue": 12,
+  "StatType": "MaxHP",
+  "StatValue": 100
+ },
+ {
+  "FaithStatID": 335,
+  "FaithStatGroupID": 3,
+  "FaithType": "Sanctuary",
+  "StepLevel": 3,
+  "StepValue": 18,
+  "StatType": "MaxHP",
+  "StatValue": 150
+ },
+ {
+  "FaithStatID": 336,
+  "FaithStatGroupID": 3,
+  "FaithType": "Sanctuary",
+  "StepLevel": 4,
+  "StepValue": 24,
+  "StatType": "MaxHP",
+  "StatValue": 200
+ }
+]

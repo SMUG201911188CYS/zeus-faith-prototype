@@ -1,0 +1,27 @@
+[
+ {
+  "Grade": "Common",
+  "GradeValue": 1,
+  "BonusGradeValue": 0
+ },
+ {
+  "Grade": "Uncommon",
+  "GradeValue": 2,
+  "BonusGradeValue": 1
+ },
+ {
+  "Grade": "Rare",
+  "GradeValue": 3,
+  "BonusGradeValue": 2
+ },
+ {
+  "Grade": "Epic",
+  "GradeValue": 4,
+  "BonusGradeValue": 3
+ },
+ {
+  "Grade": "Legendary",
+  "GradeValue": 5,
+  "BonusGradeValue": 4
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "OpenLevel": 50,
+  "UseCurrencyID": 301,
+  "AllSpinCost": 10,
+  "BundleSpinCost": 5,
+  "FixCost": 250,
+  "MaxBundleCount": 6,
+  "MaxFixCount": 3,
+  "LinkBonusValue": 1,
+  "SanctuaryBonusValue": 1
+ }
+]

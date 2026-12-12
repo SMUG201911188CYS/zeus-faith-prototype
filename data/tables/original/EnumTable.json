@@ -1,0 +1,266 @@
+[
+ {
+  "Enum": "GodType",
+  "Value": "Zeus",
+  "Order": 1,
+  "NameStringID": "ENUM_God_Zeus"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Poseidon",
+  "Order": 2,
+  "NameStringID": "ENUM_God_Poseidon"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Athena",
+  "Order": 3,
+  "NameStringID": "ENUM_God_Athena"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Ares",
+  "Order": 4,
+  "NameStringID": "ENUM_God_Ares"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Hera",
+  "Order": 5,
+  "NameStringID": "ENUM_God_Hera"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Apollo",
+  "Order": 6,
+  "NameStringID": "ENUM_God_Apollo"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Demeter",
+  "Order": 7,
+  "NameStringID": "ENUM_God_Demeter"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Artemis",
+  "Order": 8,
+  "NameStringID": "ENUM_God_Artemis"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Aphrodite",
+  "Order": 9,
+  "NameStringID": "ENUM_God_Aphrodite"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Hephaestus",
+  "Order": 10,
+  "NameStringID": "ENUM_God_Hephaestus"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Hermes",
+  "Order": 11,
+  "NameStringID": "ENUM_God_Hermes"
+ },
+ {
+  "Enum": "GodType",
+  "Value": "Dionysus",
+  "Order": 12,
+  "NameStringID": "ENUM_God_Dionysus"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Zeus",
+  "Order": 1,
+  "NameStringID": "ENUM_God_Zeus"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Poseidon",
+  "Order": 2,
+  "NameStringID": "ENUM_God_Poseidon"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Athena",
+  "Order": 3,
+  "NameStringID": "ENUM_God_Athena"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Ares",
+  "Order": 4,
+  "NameStringID": "ENUM_God_Ares"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Hera",
+  "Order": 5,
+  "NameStringID": "ENUM_God_Hera"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Apollo",
+  "Order": 6,
+  "NameStringID": "ENUM_God_Apollo"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Demeter",
+  "Order": 7,
+  "NameStringID": "ENUM_God_Demeter"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Artemis",
+  "Order": 8,
+  "NameStringID": "ENUM_God_Artemis"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Aphrodite",
+  "Order": 9,
+  "NameStringID": "ENUM_God_Aphrodite"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Hephaestus",
+  "Order": 10,
+  "NameStringID": "ENUM_God_Hephaestus"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Hermes",
+  "Order": 11,
+  "NameStringID": "ENUM_God_Hermes"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Dionysus",
+  "Order": 12,
+  "NameStringID": "ENUM_God_Dionysus"
+ },
+ {
+  "Enum": "FaithType",
+  "Value": "Sanctuary",
+  "Order": 13,
+  "NameStringID": "ENUM_FaithType_Sanctuary"
+ },
+ {
+  "Enum": "Rarity",
+  "Value": "Common",
+  "Order": 1,
+  "NameStringID": "ENUM_RARITY_Common"
+ },
+ {
+  "Enum": "Rarity",
+  "Value": "Uncommon",
+  "Order": 2,
+  "NameStringID": "ENUM_RARITY_Uncommon"
+ },
+ {
+  "Enum": "Rarity",
+  "Value": "Rare",
+  "Order": 3,
+  "NameStringID": "ENUM_RARITY_Rare"
+ },
+ {
+  "Enum": "Rarity",
+  "Value": "Epic",
+  "Order": 4,
+  "NameStringID": "ENUM_RARITY_Epic"
+ },
+ {
+  "Enum": "Rarity",
+  "Value": "Legendary",
+  "Order": 5,
+  "NameStringID": "ENUM_RARITY_Legendary"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "Divinity",
+  "Order": 1,
+  "NameStringID": "ENUM_STATTYPE_Divinity"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "WeaponAttack",
+  "Order": 2,
+  "NameStringID": "ENUM_STATTYPE_WeaponAttack"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "Attack",
+  "Order": 3,
+  "NameStringID": "ENUM_STATTYPE_Attack"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "Defense",
+  "Order": 4,
+  "NameStringID": "ENUM_STATTYPE_Defense"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "Accuracy",
+  "Order": 5,
+  "NameStringID": "ENUM_STATTYPE_Accuracy"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "Evasion",
+  "Order": 6,
+  "NameStringID": "ENUM_STATTYPE_Evasion"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "MaxHP",
+  "Order": 7,
+  "NameStringID": "ENUM_STATTYPE_MaxHP"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "WeaponAmplification",
+  "Order": 8,
+  "NameStringID": "ENUM_STATTYPE_WeaponAmplification"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "MaxMP",
+  "Order": 9,
+  "NameStringID": "ENUM_STATTYPE_MaxMP"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "HPRegen",
+  "Order": 10,
+  "NameStringID": "ENUM_STATTYPE_HPRegen"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "PotionRecovery",
+  "Order": 11,
+  "NameStringID": "ENUM_STATTYPE_PotionRecovery"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "SkillReuse",
+  "Order": 12,
+  "NameStringID": "ENUM_STATTYPE_SkillReuse"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "ManaEfficiency",
+  "Order": 13,
+  "NameStringID": "ENUM_STATTYPE_ManaEfficiency"
+ },
+ {
+  "Enum": "StatType",
+  "Value": "PotionCapacity",
+  "Order": 14,
+  "NameStringID": "ENUM_STATTYPE_PotionCapacity"
+ }
+]

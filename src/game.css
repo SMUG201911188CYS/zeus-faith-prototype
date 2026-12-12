@@ -1,0 +1,266 @@
+/* Geometry is in native 1920×1080 screen pixels. */
+#screen { background: #111417; }
+.backdrop:before { background: radial-gradient(ellipse at 53% 39%,#3c3930 0%,#232626 39%,#17191b 71%,#0c0e10); filter:none; }
+.backdrop:after { background: linear-gradient(0deg,#0a0b0f99,transparent 25%,transparent 77%,#090a0e66), url("art/grain.png"); opacity:.8; }
+.boardBG:after,.listBG:after { background-image:linear-gradient(0deg,#07090ccb,transparent 33%,transparent 75%,#08090b87),url("art/grain.png"),none; background-position:center,center,50% 80%;background-size:100% 100%,auto,1800px auto;background-repeat:no-repeat,repeat,no-repeat;opacity:.32;}
+.listBG:before { background:radial-gradient(ellipse at 49% 41%,#2d2925,#1b1a1b 51%,#101013 90%); }
+.listBG:after { opacity:.23; }
+.head,#screen[data-case^="S1"] .head { height:76px;z-index:6;padding:0 24px 2px 21px;background:linear-gradient(#0c0d0fe6,#0c0e101c 92%,transparent); }
+.titlegroup {gap:12px}.titlegroup strong{font-size:36px}.info {width:22px;height:22px;font-size:16px}
+.balances {font-size:22px;gap:24px}.balances>span{gap:5px}.balances svg{width:22px;height:22px}.prob{font-size:18px}.headerRight{gap:19px}.headerRight>.icon{width:34px;height:34px}
+.cornerButton{font-size:17px;height:75px;width:92px;bottom:21px;gap:0}.cornerButton.left{left:11px}.cornerButton.right{right:16px}.cornerButton .icon{filter:drop-shadow(0 1px 2px #060606)}
+.cardRack{top:50%;gap:23px}.regionCard{width:357px;height:686px;border:0;box-shadow:1px 5px 7px #08080aa8,0 0 0 1px #5f503c;background:#272522;}
+.painting{inset:0;background-size:300% 100%;filter:none}
+.regionCard:after{background:linear-gradient(0deg,#1c1918cc 0%,#1b181748 4%,transparent 19%,transparent 75%,#3429224a 100%);box-shadow:inset 0 0 13px 4px #110f0da8;}
+.cardScore{position:absolute;inset:12px 8px auto;height:170px;background:repeating-linear-gradient(0deg,transparent 0 4px,#d2ae7417 4px 5px,transparent 5px 8px);mask-image:linear-gradient(180deg,#0008,transparent 95%);transform:rotate(-.6deg)}
+.cardName{top:63px;font-size:29px;color:#e3d1a6}.cardline{inset:9px;border:1px solid #b39a6a69;box-shadow:inset 0 0 0 3px #1f1d175c, inset 0 0 0 4px #a48c5f2d;}
+.filigree{opacity:.58;width:17px;height:17px;border-width:1px}.filigree:before{inset:3px 6px 6px 3px}.tl,.tr{top:9px}.bl,.br{bottom:9px}.tl,.bl{left:9px}.tr,.br{right:9px}
+.tabcol{left:20px;top:88px;width:235px}.tabcol h2{height:44px;margin:0 0 13px 1px;font-size:26px}
+.tabWindow{height:804px;mask-image:none}.tab{height:57px;margin:0 0 4px;padding:0 14px;gap:12px;font-size:19px;border:1px solid #535655a8;background:linear-gradient(115deg,#303337df,#25282ad9 75%,#222528f0),url("art/grain.png");box-shadow:inset 0 0 0 1px #84857b22}.tab img{box-shadow:none;border:0}
+.tab.chosen{border-color:#aa9268;color:#e7d5ab;background:linear-gradient(105deg,#4a4437e6,#37362fe6 73%,#30302a);box-shadow:inset 0 0 0 1px #b4a27b36}.tab.chosen:after{border-top-width:6px;border-left-width:6px}
+.atlas{left:351px;top:87px;width:1078px;height:679.14px;filter:drop-shadow(0 7px 6px #05060894)}.atlasPaper,.boardCloseup .atlasPaper{filter:none;mask-image:linear-gradient(90deg,transparent,#000 2%,#000 98%,transparent)}
+.boardCloseup{background:radial-gradient(ellipse,#2d2e2a,#17191a 68%,#0f1112)}
+.parchment{right:18px;top:93px;bottom:24px;width:415px;border:0;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#121313 0%,#2c2a27 2%,#252321 4%,#211f1e 32%,#252321 76%,#242321 96%,#141515 99%,#101113);box-shadow:0 5px 9px #09090990}
+.parchment:after{z-index:-1;opacity:.42}.scrollArt{display:block;inset:auto 0 0;height:265px;opacity:.6;background:none center bottom/100% auto no-repeat;mask-image:linear-gradient(transparent,#000 35%);filter:none;}
+.scrollHead{position:relative;height:63px;padding:0 21px;color:#e4d3b1;font-size:21px;letter-spacing:-.4px;border:0;border-radius:3px 5px 7px 6px;background:linear-gradient(90deg,#15141375,transparent 6%,transparent 92%,#0d0b0a85),url("art/grain.png"),linear-gradient(#171514,#37322c 12%,#51483e 31%,#453e35 53%,#36312c 78%,#171716 99%);box-shadow:0 4px 7px #070707b8}.scrollHead span:last-child{font-size:18px}
+.stepList{margin:12px 17px 0 17px}.step{height:94px;color:#999992}.step:before{left:23px;width:4px}.diamond{width:47px;height:47px;margin:8px 0 0 2px}.diamond:before{width:36px;height:36px}.diamond:after{width:27px;height:27px}.diamond>span{font-size:21px}
+.stepBody{margin-left:1px}.threshold{font-size:15px;padding:0 8px 1px;color:#938f83}.threshold .num{font-size:18px}.reward{min-height:33px;font-size:18px;border:0;background:linear-gradient(90deg,#171819b0,transparent);position:relative;padding:1px 10px 4px 8px}
+.reward:before{position:absolute;content:"";height:1px;left:0;right:0;top:0;background:linear-gradient(90deg,#867b65ab,#867b6540 82%,transparent)}.reward>.num{font-size:20px}
+.reached .reward{background:radial-gradient(ellipse at 48% 0%,#437f6a83,transparent 67%),linear-gradient(110deg,#234c46,#254c43b0 54%,transparent 98%)}.reached .reward:before{background:linear-gradient(90deg,#c0a474 0%,#ae9563 66%,transparent)}
+.control{top:770px;left:341px;width:1098px;height:277px}.checkline{top:12px;font-size:18px;gap:8px}.check{width:21px;height:21px;border:1px solid #a79976;box-shadow:inset 0 0 0 2px #08090b}.check.on:before{height:13px;margin:3px}
+.guide{top:50px;font-size:18px;min-height:29px;background:linear-gradient(90deg,transparent,#10111454 33%,#10111454 67%,transparent)}
+.itemSlot{height:46px;top:92px;min-width:218px;gap:10px;font-size:18px}.itemIcon{background:radial-gradient(ellipse at 50% 100%,color-mix(in srgb,var(--grade) 40%,#171a20) 0%,#1a1c20 90%)}.itemSlot .itemIcon,.slotSocket{width:35px!important;height:35px!important}
+.actionrow{gap:9px}.actionrow button{width:220px;height:53px;font-size:21px;border:1px solid #8a7859;box-shadow:inset 0 0 0 1px #c9bb9820,0 2px 3px #040405a8}.actionrow .secondary{border-color:#64717a}.actionrow button:before{background-size:120px 53px;opacity:.31}
+.costs{top:auto;bottom:62px;left:calc(50% + 114.5px);height:32px}.price{height:32px;min-width:94px;padding:0 9px 0 5px;gap:5px;border-color:#766d56}.price svg{width:23px;height:23px}.price .num{font-size:21px}
+.effectDrawer{width:391px;padding:94px 24px 99px;background:linear-gradient(110deg,#202124fa,#1c1e20f7),url("art/grain.png")}.effectDrawer.applied{width:437px;padding-top:85px}.drawerTitle{font-size:21px;padding:8px 0}.effectLine{font-size:18px;min-height:34px;padding:3px 4px}.effectGroup{font-size:19px;min-height:35px}.effectLine .num{font-size:20px}.empty{font-size:18px}
+.popup{width:538px;padding:0 20px 21px;border:1px solid #655b4d;background:linear-gradient(145deg,#2b2b2cef,#191a1cfb 55%),url("art/grain.png");box-shadow:0 9px 36px #0009,inset 0 0 0 3px #171819}.popupHead{height:62px}.popupHead strong{font-size:25px}.popupHead>.icon{top:17px;width:26px;height:26px}
+.itemRow{height:66px;margin:2px 0;padding:5px 12px;gap:10px;font-size:19px}.itemRow .itemIcon,.clearBox{width:49px!important;height:49px!important}.itemRow.registered{border:1px solid #c0a478;background:linear-gradient(90deg,#222c2bea,#222326);box-shadow:inset 0 0 0 1px #72654e}.badge,.owned{font-size:16px}.itemRow.unavailable{filter:brightness(.48)}.toast{top:22%;padding:9px 117px;font-size:19px}
+.captureLayer{position:absolute;right:0;top:0;width:1721px;height:888px;transform:scale(1.2162162162162162);transform-origin:top right}
+.menuCapture{position:absolute;inset:0;width:1721px;height:888px}
+.faithMenu{position:absolute;left:1402px;top:328px;width:53px;height:61px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:2px;line-height:19px;font-size:14px;letter-spacing:-.8px;color:#c5bba6;text-shadow:0 1px 2px #070707}
+.faithSymbol{height:42px;width:42px;display:grid;place-items:center;position:relative}.faithSymbol>.icon{filter:grayscale(.7) brightness(.43);opacity:.88}.faithLock{position:absolute;left:34px;top:-8px;width:15px;height:20px}
+
+/* Surface levels and lettering measured on the rendered plates. */
+.atlasPaper,.boardCloseup .atlasPaper{filter:brightness(.77) saturate(.92)}
+.parchment{background:linear-gradient(90deg,#101011 0%,#242321 2%,#1b1a19 4%,#191817 33%,#1b1a19 75%,#1b1b1a 96%,#121213 99%,#101012)}
+.parchment:after{opacity:.19}
+.scrollArt{height:251px;background:url("art/regions.png") left 80%/300% auto no-repeat;opacity:.48;mask-image:linear-gradient(180deg,transparent,#0009 28%,#000 85%,#000c)}
+.scrollHead{background:linear-gradient(90deg,#15141375,transparent 6%,transparent 92%,#0d0b0a85),linear-gradient(#181615,#302b25 10%,#4b4035 30%,#423a32 47%,#302b27 77%,#161415 99%);}
+.boardBG:after,.listBG:after{background-image:linear-gradient(0deg,#090a0ed9,transparent 31%,transparent 73%,#0c0d10ad),url("art/grain.png"),url("art/regions.png");background-position:center,center,0% 65%;background-size:100% 100%,auto,300% auto;opacity:.13;filter:saturate(.22)}
+.cardScore{background:url("art/score.svg") center top/100% auto no-repeat;opacity:.32;height:185px;mask-image:linear-gradient(105deg,#0008,#0009 58%,#0002),linear-gradient(180deg,#000,#0008 55%,transparent);mask-composite:intersect}
+.faithMenu{font-size:12.7px;font-weight:400;gap:1px;letter-spacing:-.6px}
+
+/* Full-resolution reference glyphs and the lowest contrast part of the card engraving. */
+.cardScore{opacity:.59;mask-image:linear-gradient(105deg,#000a,#000d 52%,#0007),linear-gradient(180deg,#000,#000c 58%,transparent)}
+.cornerButton.right .icon{width:57px;height:57px}.cornerButton.left .icon{width:58px;height:58px}.cornerButton.raised{color:#e9d5ac}
+
+.itemSlot{width:252px}.costs{width:220px}
+
+.atlasInner { position:absolute; inset:0; width:100%; height:100%; }
+.atlasPaper, .boardCloseup .atlasPaper {
+  mask-image: linear-gradient(90deg,transparent,#000 2%,#000 98%,transparent),
+              linear-gradient(transparent 10%,#000 15%,#000 85%,transparent 90%);
+  mask-composite: intersect;
+}
+.toast { top:23%; left:50%; transform:translate(-50%,-50%); padding:0; background:none;
+  font-size:21px; line-height:1.25; font-weight:500; color:white; letter-spacing:0;
+  text-shadow:0 1px 2px #1b130d,0 0 5px #1b130d,0 1px 9px #251c13; }
+
+/* The guide follows the lower paper edge. The empty socket keeps its space. */
+#screen > .atlas { top: 126px; }
+.control { top: 810px; height: 249px; }
+.guide { top: 0; }
+.checkline { top: 51px; }
+.itemSlot {
+  top: 87px; width: 231px; min-width: 0; height: 58px; padding: 3px 12px 3px 2px;
+  border: 0; gap: 8px; justify-content: flex-start; font-size: 18px;
+  background: linear-gradient(90deg, #080b10ed 0%, #101216da 42%, #111318bb 84%, #16181c00);
+}
+.itemSlot .itemIcon, .itemSlot .slotSocket {
+  flex: none; width: 50px!important; height: 50px!important; border: 2px solid #575653;
+  box-shadow: inset 0 0 0 1px #16171b, 0 1px 3px #050609bb;
+}
+.itemSlot .itemIcon {background: radial-gradient(ellipse at 50% 78%,#314861,#17212e 75%);border-color:#555962;}
+.itemSlot .slotSocket {background:#0b0c0f;}
+.itemSlot .slotSocket { border-color:#454546; }
+.slotSocket:before {
+  width:27px; height:27px; background:linear-gradient(135deg,#f0e7d2,#c5b8a2);
+  clip-path:polygon(37% 0,63% 0,63% 5%,56% 7%,56% 44%,93% 44%,95% 37%,100% 37%,100% 63%,95% 63%,93% 56%,56% 56%,56% 93%,63% 95%,63% 100%,37% 100%,37% 95%,44% 93%,44% 56%,7% 56%,5% 63%,0 63%,0 37%,5% 37%,7% 44%,44% 44%,44% 7%,37% 5%);
+}
+.slotSocket:after {display:none;}
+.itemSlot > span:nth-child(2) {white-space:nowrap;letter-spacing:-.55px;}
+.itemSlot > span:nth-child(3) {margin-left:auto;white-space:nowrap;font-size:19px;}
+.costs {bottom:62px;}
+
+/* Keep v5's extents and align both centres to the middle of the viewport. */
+#screen > .atlas, .control { left: 50%; transform: translateX(-50%); }
+
+/* v11: keep the v10 atlas scale and the action row's bottom anchor. */
+#screen > .atlas { top: 164px; }
+.centerFlame {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  height: 53px; width: auto; pointer-events: none;
+}
+.control { top: 848px; height: 211px; }
+.checks {
+  position: absolute; top: 49px; left: 50%; transform: translateX(-50%);
+  display: grid; gap: 8px; justify-items: start;
+}
+.checks .checkline {
+  position: static; transform: none; white-space: nowrap;
+  justify-content: flex-start;
+}
+[data-active="false"] circle {filter:saturate(.68) brightness(.73);}
+.checkline input.check { appearance: none; margin: 0; border-radius: 0; }
+.checkline input:checked::before {
+  content: ""; display: block; margin: 3px; height: 13px;
+  background: linear-gradient(135deg,#fff0ab,#a57830); border: 1px solid #dec288;
+}
+
+html, body { overflow: hidden; }
+#screen { transform-origin: top left; }
+.tabcol { top: 145px; }
+.tabWindow {
+  position: relative; overflow-y: auto; overscroll-behavior: contain;
+  scrollbar-width: none; touch-action: pan-y; user-select: none;
+}
+.tabWindow::-webkit-scrollbar { display: none; }
+.tabWindow .tab {
+  width: 100%; text-align: left; font-family: inherit; font-weight: inherit;
+  border-radius: 0; cursor: pointer;
+}
+.tabWindow .tab:focus-visible { outline: 2px solid #c4b797; outline-offset: -3px; }
+.godTab {
+  display: grid; grid-template-columns: 33px 1fr 66px; gap: 12px;
+}
+.pointTrack {
+  display: block; height: 6px; overflow: hidden; border-radius: 2px;
+  background: #414b49; box-shadow: inset 0 1px 1px #10161588;
+}
+.pointTrack i { display: block; height: 100%; background: #779891; }
+.pointValue {
+  width: 66px; text-align: center; white-space: pre;
+  font-size: 18px; font-variant-numeric: tabular-nums; letter-spacing: 0; color: #dfded6;
+}
+.pointValue > span { display: inline-block; width: 20px; }
+.pointValue .current { text-align: right; }
+.pointValue .goal { text-align: left; color: #c1c6c1; }
+.costs { justify-content: center; }
+.costs [hidden] { display: none; }
+
+/* Both side panels share the atlas border box in the native scene. */
+#screen { --map-top: 164px; --map-height: 679.14px; }
+#screen > .atlas, .tabcol, .stagePanel { top: var(--map-top); height: var(--map-height); }
+.tabWindow { height: 100%; }
+.tabWindow .tab { margin-bottom: 8px; }
+.tabWindow .tab:last-child { margin-bottom: 0; }
+/* Native-size list plates, the cut stone reward markers, and their raised spine. */
+.tabWindow .tab {
+  --course: 0px;
+  border: 0;
+  padding-inline: 15px;
+  background: url("art/faith/slate.png") 0 var(--course) / 235px 228px no-repeat;
+  color: #ced0c9;
+  box-shadow: none;
+  text-shadow: 0 1px 2px #121516;
+}
+.tabWindow .tab:nth-child(4n+2) { --course: -57px; }
+.tabWindow .tab:nth-child(4n+3) { --course: -114px; }
+.tabWindow .tab:nth-child(4n) { --course: -171px; }
+.tabWindow .tab.chosen { background-image: url("art/faith/slate-selected.png"); }
+.tabWindow .tab.chosen::after { content: none; }
+.tabWindow .tab > .icon { filter: grayscale(.95) brightness(.88); }
+.tabWindow .tab > img { opacity: .87; filter: drop-shadow(0 1px 1px #141719); }
+.pointTrack {
+  height: 6px;
+  border-radius: 0;
+  background: linear-gradient(#12191a, #293236 65%, #3c4444);
+  box-shadow: 0 1px 0 #4d5554;
+  clip-path: polygon(3px 0, 100% 0, calc(100% - 3px) 100%, 0 100%);
+}
+.pointTrack i {
+  background: linear-gradient(#8fa59e, #728c86 30%, #566f6b 75%, #465a56);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 2px) 100%, 0 100%);
+}
+.pointValue { color: #d9d9ce; }
+.pointValue .goal { color: #bdc0b9; }
+.stagePanel {
+  position: absolute; right: 20px; width: 366px;
+  display: flex; flex-direction: column; overflow: hidden;
+  color: #c6c5bb;
+}
+.stageHead {
+  position: relative; flex: none; height: 75px;
+  display: flex; align-items: center; gap: 12px; padding: 0 10px 6px;
+  background: linear-gradient(90deg,#1315157a, #191b1b30 70%, transparent);
+  text-shadow: 0 2px 2px #0f1010;
+}
+.stageHead::after {
+  content: ""; position: absolute; left: 2px; right: 0; bottom: 0; height: 2px;
+  background: linear-gradient(90deg,#5d6059,#777970 17%,#585b56 45%,#3a3d3a90 80%,transparent);
+}
+.stageEmblem {
+  width: 53px; height: 48px; display: grid; place-items: center; flex: none;
+  filter: grayscale(1) drop-shadow(0 1px 2px #101112);
+  opacity: .82;
+}
+.stageHead h2 { margin: 0 0 2px; font-size: 24px; color: #d7d6cc; font-weight: 600; letter-spacing: -.65px; }
+.stageSummary { display: block; font-size: 15px; color: #b8bab3; }
+.stageSummary .num { font-size: 18px; }
+.stageWindow {
+  min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain;
+  scrollbar-width: none; touch-action: pan-y; user-select: none;
+}
+.stageWindow::-webkit-scrollbar { display: none; }
+.stageWindow:focus-visible { outline: 1px solid #779891; outline-offset: -2px; }
+.stageList {
+  list-style: none; margin: 0; padding: 0;
+  min-height: 100%; align-content: end;
+  /* Keep the viewport's fractional pixel at the top so the last scroll offset is integral. */
+  min-height: round(down, 100%, 1px);
+  position: relative; top: mod(100%, 1px);
+}
+.stageRow {
+  height: 96px; display: grid; grid-template-columns: 70px 1fr; position: relative;
+  align-items: center; isolation: isolate;
+}
+.stageRow::before {
+  content: ""; position: absolute; left: 32px; width: 7px;
+  inset-block: 0; background: url("art/faith/spine.png") repeat-y;
+}
+.stageRow.earned::before { background-image: url("art/faith/spine-earned.png"); }
+.stageRow:not(.earned):has(+ .earned)::before {
+  background: url("art/faith/spine.png") left top / 7px 48px no-repeat,
+              url("art/faith/spine-earned.png") left bottom / 7px 48px no-repeat;
+}
+.stageRow:last-child::before { bottom: 50%; }
+.stageRow .rank {
+  position: relative; z-index: 1; place-self: center; display: grid; place-items: center;
+  width: 60px; height: 60px; padding-bottom: 1px;
+  background: url("art/faith/rank.png") center / contain no-repeat;
+  font-size: 23px; color: #c1beb3; text-shadow: 0 1px 2px #0e1010;
+}
+.stageRow.earned .rank { background-image: url("art/faith/rank-earned.png"); color: #e1c392; }
+.stageBody { position: static; margin-left: -1px; }
+.stageThreshold {
+  position: absolute; left: 52px; top: 9px;
+  font-size: 13px; color: #b5b7af; text-shadow: 0 1px 2px #111213;
+}
+.stageThreshold .num { font-size: 17px; }
+.stageStat {
+  position: relative; height: 34px; display: flex;
+  align-items: center; justify-content: space-between; padding-right: 19px;
+  font-size: 19px; color: #c7c9bf; text-shadow: 0 1px 2px #131717;
+}
+.stageStat::before {
+  content: ""; position: absolute; left: -29px; right: 0; height: 1px; top: 0;
+  background: linear-gradient(90deg, #65645a, #57584f 47%, #4e50466b 87%, transparent);
+}
+.stageRow.earned::after {
+  content: ""; position: absolute; z-index: -1; left: 34px; right: 0; top: 31px; height: 54px;
+  background: url("art/faith/earned-band.png") left top / 100% 100% no-repeat;
+}
+.stageRow.earned .stageStat::before {
+  background: linear-gradient(90deg, #a0b4a3, #8ea99a 36%, #6f9688 62%, #49645c99 84%,transparent);
+}
+.valueMark { width: 13px; height: 1px; background: currentColor; }

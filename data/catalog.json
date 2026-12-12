@@ -1,0 +1,22 @@
+{
+ "source": {"file": "신앙 기획서_v0.16.pptx", "pages": "9 ~ 12쪽 데이터 테이블, 30쪽 스트링 테이블"},
+ "groups": [
+  {"id": "original", "label": "기획서 테이블", "description": "덱이 정의한 테이블과 덱이 참조한 기존 테이블입니다. 컬럼은 덱 그대로, 값은 덱에 없으면 시연용입니다."},
+  {"id": "prototype", "label": "목업에서 더한 테이블", "description": "시작 판 · 지갑 · 그림 경로 · 목업 전용 문구처럼 목업을 돌리려고 더한 테이블입니다."}
+ ],
+ "tables": [
+  {"name": "FaithTable", "group": "original", "pages": "9 · 10쪽", "key": ["FaithID"], "role": "지도 하나 = 행 하나. 이름 · 그림 · 스탯 그룹 · 성소 그룹을 묶음", "demo": "지도 3곳, 그림은 ResourceTable ID"},
+  {"name": "FaithStatGroupTable", "group": "original", "pages": "9 · 10쪽", "key": ["FaithStatID"], "role": "지도마다 신 · 잊힌 성소의 단계 문턱과 능력치", "demo": "문턱은 v48 값(신 4 ~ 48, 성소 6 ~ 24), 능력치 종류 · 수치는 시연용"},
+  {"name": "FaithConfigTable", "group": "original", "pages": "9 · 11쪽", "key": [], "role": "모든 지도가 함께 쓰는 값 한 행", "demo": "비용 · 상한 · 보너스 모두 시연용(FixCost 250은 규칙 예시 값)"},
+  {"name": "FaithSanctuaryTable", "group": "original", "pages": "9 · 11쪽", "key": ["FaithSanctuaryID"], "role": "잊힌 성소에 속한 칸 번호", "demo": "세 지도 모두 v48 성소 4칸(1 · 7 · 18 · 36). 성소 그림이 이 모양에 맞춰져 있음"},
+  {"name": "FaithGradeTable", "group": "original", "pages": "9 · 12쪽", "key": ["Grade"], "role": "등급별 칸 포인트와 같은 등급 연결 보너스", "demo": "v48 값 1 ~ 5, 0 ~ 4"},
+  {"name": "FaithProbabilityTable", "group": "original", "pages": "9 · 12쪽", "key": ["GodType", "Grade"], "role": "칸마다 신과 등급을 함께 뽑는 백만분율 확률", "demo": "등급 50 · 30 · 14 · 5 · 1%, 등급 안 12신 같게. 12로 나눠지지 않는 나머지는 앞쪽 신에 1씩"},
+  {"name": "EnumTable", "group": "original", "pages": "12쪽", "key": ["Enum", "Value"], "role": "GodType · FaithType(덱), Rarity · StatType(기존 Enum)", "demo": "Rarity · StatType은 장비 강화 프로토타입 것"},
+  {"name": "CurrencyTable", "group": "original", "pages": "9쪽(기존 테이블)", "key": ["CurrencyID"], "role": "소모 재화. 신앙의 씨앗 행을 더함", "demo": "ID 301과 그림 키는 시연용"},
+  {"name": "StringTable", "group": "original", "pages": "12 · 30쪽", "key": ["ID"], "role": "화면 문구", "demo": "30쪽 문구 그대로 + Enum 출력 문구"},
+  {"name": "BoardSeedTable", "group": "prototype", "pages": "", "key": ["FaithID", "FaithCellIndex"], "role": "지도마다 처음 열 때의 36칸 신 · 등급", "demo": "v48 판 셋: 1 처음 지도, 2 재건 전, 3 재건 후"},
+  {"name": "WalletSeedTable", "group": "prototype", "pages": "", "key": ["WalletSet", "CurrencyID"], "role": "시작 보유 재화. Short는 재화 부족 케이스", "demo": ""},
+  {"name": "ResourceTable", "group": "prototype", "pages": "", "key": ["ResourceID"], "role": "그림 경로", "demo": "v48 그림"},
+  {"name": "MockStringTable", "group": "prototype", "pages": "", "key": ["ID"], "role": "덱에 없는 목업 전용 문구(버튼 읽기 이름, 미정 지역 이름)", "demo": ""}
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "CurrencyID": 1,
+  "NameStringID": "CURRENCY_1",
+  "ImageResource": "coin",
+  "Kind": "Gold"
+ },
+ {
+  "CurrencyID": 2,
+  "NameStringID": "CURRENCY_2",
+  "ImageResource": "gem",
+  "Kind": "Diamond"
+ },
+ {
+  "CurrencyID": 301,
+  "NameStringID": "ITEM_NAME_FAITH_SEED",
+  "ImageResource": "seed",
+  "Kind": "FaithSeed"
+ }
+]

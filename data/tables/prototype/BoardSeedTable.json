@@ -1,0 +1,650 @@
+[
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 1,
+  "GodType": "Ares",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 2,
+  "GodType": "Hephaestus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 3,
+  "GodType": "Ares",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 4,
+  "GodType": "Hermes",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 5,
+  "GodType": "Athena",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 6,
+  "GodType": "Hermes",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 7,
+  "GodType": "Hephaestus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 8,
+  "GodType": "Poseidon",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 9,
+  "GodType": "Artemis",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 10,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 11,
+  "GodType": "Dionysus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 12,
+  "GodType": "Poseidon",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 13,
+  "GodType": "Athena",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 14,
+  "GodType": "Demeter",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 15,
+  "GodType": "Dionysus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 16,
+  "GodType": "Zeus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 17,
+  "GodType": "Artemis",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 18,
+  "GodType": "Demeter",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 19,
+  "GodType": "Zeus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 20,
+  "GodType": "Athena",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 21,
+  "GodType": "Aphrodite",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 22,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 23,
+  "GodType": "Hermes",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 24,
+  "GodType": "Apollo",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 25,
+  "GodType": "Demeter",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 26,
+  "GodType": "Artemis",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 27,
+  "GodType": "Aphrodite",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 28,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 29,
+  "GodType": "Hephaestus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 30,
+  "GodType": "Apollo",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 31,
+  "GodType": "Zeus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 32,
+  "GodType": "Ares",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 33,
+  "GodType": "Aphrodite",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 34,
+  "GodType": "Poseidon",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 35,
+  "GodType": "Dionysus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 1,
+  "FaithCellIndex": 36,
+  "GodType": "Apollo",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 1,
+  "GodType": "Poseidon",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 2,
+  "GodType": "Hermes",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 3,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 4,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 5,
+  "GodType": "Demeter",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 6,
+  "GodType": "Athena",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 7,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 8,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 9,
+  "GodType": "Apollo",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 10,
+  "GodType": "Apollo",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 11,
+  "GodType": "Hephaestus",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 12,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 13,
+  "GodType": "Hermes",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 14,
+  "GodType": "Artemis",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 15,
+  "GodType": "Zeus",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 16,
+  "GodType": "Demeter",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 17,
+  "GodType": "Demeter",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 18,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 19,
+  "GodType": "Artemis",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 20,
+  "GodType": "Athena",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 21,
+  "GodType": "Zeus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 22,
+  "GodType": "Zeus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 23,
+  "GodType": "Ares",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 24,
+  "GodType": "Dionysus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 25,
+  "GodType": "Dionysus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 26,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 27,
+  "GodType": "Hephaestus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 28,
+  "GodType": "Aphrodite",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 29,
+  "GodType": "Athena",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 30,
+  "GodType": "Hephaestus",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 31,
+  "GodType": "Apollo",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 32,
+  "GodType": "Zeus",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 33,
+  "GodType": "Ares",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 34,
+  "GodType": "Aphrodite",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 35,
+  "GodType": "Aphrodite",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 2,
+  "FaithCellIndex": 36,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 1,
+  "GodType": "Poseidon",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 2,
+  "GodType": "Hermes",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 3,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 4,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 5,
+  "GodType": "Demeter",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 6,
+  "GodType": "Athena",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 7,
+  "GodType": "Poseidon",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 8,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 9,
+  "GodType": "Apollo",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 10,
+  "GodType": "Apollo",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 11,
+  "GodType": "Hephaestus",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 12,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 13,
+  "GodType": "Hermes",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 14,
+  "GodType": "Artemis",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 15,
+  "GodType": "Zeus",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 16,
+  "GodType": "Demeter",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 17,
+  "GodType": "Demeter",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 18,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 19,
+  "GodType": "Artemis",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 20,
+  "GodType": "Athena",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 21,
+  "GodType": "Zeus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 22,
+  "GodType": "Zeus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 23,
+  "GodType": "Ares",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 24,
+  "GodType": "Dionysus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 25,
+  "GodType": "Dionysus",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 26,
+  "GodType": "Hera",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 27,
+  "GodType": "Hephaestus",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 28,
+  "GodType": "Aphrodite",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 29,
+  "GodType": "Athena",
+  "Grade": "Common"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 30,
+  "GodType": "Hephaestus",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 31,
+  "GodType": "Apollo",
+  "Grade": "Uncommon"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 32,
+  "GodType": "Zeus",
+  "Grade": "Rare"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 33,
+  "GodType": "Ares",
+  "Grade": "Legendary"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 34,
+  "GodType": "Aphrodite",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 35,
+  "GodType": "Aphrodite",
+  "Grade": "Epic"
+ },
+ {
+  "FaithID": 3,
+  "FaithCellIndex": 36,
+  "GodType": "Poseidon",
+  "Grade": "Rare"
+ }
+]
