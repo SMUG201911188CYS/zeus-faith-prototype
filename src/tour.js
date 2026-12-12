@@ -1,5 +1,5 @@
-// 진행 예시: the deck's six steps (deck p7, data/runtime/deck_ui.js) played on the live screen.
-// The right panel says what each step shows and what to press; a gold ring marks that one place. Nothing is blocked.
+// 진행 예시: the deck's six-step guide (deck p7, data/runtime/deck_ui.js) played on the live screen.
+// The right panel says what to do, what to look for and what to press now; a gold ring marks that one place. Nothing is blocked.
 // Every task is judged by the game's state, so any way of getting there (button, land, back) keeps it in step.
 //   no:    deck step.  say: what to press.  at: the ring's place.
 //   until: done when the game reaches this state.  act: done when this is pressed and its spread has finished.
@@ -27,8 +27,8 @@ function restoreTask() {
     && shrineGods(isFixed).size <= 1;
   return fits ? spreadTask : {say: '취소 누르고 성소 칸으로 다시 고르기', at: () => $('.secondary')};
 }
-// Task numbers below: 3 = 영역 선택 누르기, 4 = 칸 고르기.
-const areaBack = () => !selecting ? 3 : pressedHits().length < areaLimit ? 4 : null;
+// Task numbers below: 2 = 영역 선택 누르기, 3 = 칸 고르기.
+const areaBack = () => !selecting ? 2 : pressedHits().length < areaLimit ? 3 : null;
 const topGodTab = () => {
   const points = tab => Number(tab.querySelector('.current').textContent.replace(/\D/g, ''));
   return [...screen.querySelectorAll('.godTab')].reduce((best, tab) => points(tab) > points(best) ? tab : best);
@@ -37,9 +37,8 @@ const topGodTab = () => {
 const tasks = [
   {no: 1, list: true, say: '지역 카드 누르기', at: () => $('.regionCard'), until: () => activeRegion},
   {no: 2, ...spreadTask, act: '.primary', until: () => selecting},
-  {no: 3, say: '전체 전파 잠금 누르기', at: () => $('.checkline'), until: () => selecting || $('.check').checked},
   {no: 3, say: '영역 선택 누르기', at: () => $('.secondary'), until: () => selecting},
-  {no: 3, ...landTask, until: () => pressedHits().length >= areaLimit, back: () => selecting ? null : 3},
+  {no: 3, ...landTask, until: () => pressedHits().length >= areaLimit, back: () => selecting ? null : 2},
   {no: 3, say: '고른 칸 하나를 길게 눌러 고정하기', hold: true, at: () => pressedHits()[0],
     until: () => $('[data-pin]:not([display="none"])'), back: areaBack},
   {no: 3, ...spreadTask, act: '.primary', back: areaBack},
@@ -75,13 +74,16 @@ document.body.append(tourRing, tourGauge, tourHand);
 
 // --- right panel
 const demoPanel = document.querySelector('.demo');
-demoPanel.innerHTML = `<h2>진행 예시</h2><p class="demoLead">금빛 테두리를 누르면 다음 단계로 넘어갑니다.</p><ol>${
+demoPanel.innerHTML = `<h2>따라 해 보기</h2><p class="demoLead">금빛 테두리를 누르면 6단계까지 이어집니다.</p><ol>${
   deckDemo.map(({no, text}) => `<li data-step="${no}"><button type="button" data-demo="${no}" aria-label="${no}단계부터 보기"><b>${no}</b><span>${
     text.split('\n').map(line => `<span>${line}</span>`).join('')}</span></button>${
-    no === 5 ? '<p class="demoNote">시연용: 성소가 재건되는 결과로 정해 둠</p>' : ''}<p class="demoDo" aria-live="polite" hidden></p></li>`).join('')}</ol>`;
+    no === 5 ? '<p class="demoNote">시연용: 성소가 재건되는 결과로 정해 둠</p>' : ''}<p class="demoDo" aria-live="polite" hidden></p></li>`).join('')}</ol><h3>더 보면 좋은 것</h3><div class="demoMore">${
+  deckUI.more.map(([name, look]) => `<button type="button" data-more="${name}"><b>${name}</b><span>${look}</span></button>`).join('')}</div>`;
+const openMore = {'설명': () => setMode('explain'), '데이터': () => openData(), '확률 정보': () => openProbability()};
 demoPanel.addEventListener('click', e => {
   const button = e.target.closest('[data-demo]');
   if (button) startStep(Number(button.dataset.demo));
+  openMore[e.target.closest('[data-more]')?.dataset.more]?.();
 });
 document.querySelector('.cases').addEventListener('click', e => { if (e.target.closest('[data-case]')) goTask(-1); });
 

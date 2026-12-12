@@ -92,6 +92,11 @@ body[data-mode="explain"] .explainPanel { display: block; margin-top: 18px; padd
 .demo li[aria-current] { border-left-color: var(--gold); background: #2a2a23; padding-bottom: 10px; }
 .shellSide .demo button { display: grid; grid-template-columns: 20px 1fr; gap: 8px; margin: 0; padding: 8px; border: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
 .demo button > span > span { display: block; }
+.demo li button > span > span:first-child { font-size: 14px; font-weight: 700; color: #b9b3a3; }
+.demo li[aria-current] button > span > span:first-child { color: #f0e2c0; }
+.demo h3 { margin: 20px 0 6px; font-size: 14px; color: var(--text); }
+.shellSide .demoMore button { display: block; margin-top: 6px; padding: 7px 10px; border: 1px solid var(--rule); }
+.shellSide .demoMore b { display: block; font-size: 13px; color: var(--text); }
 .demo button b { font-size: 15px; line-height: 1.3; font-variant-numeric: tabular-nums; }
 .shellSide .demo li.done button b { color: var(--gold); }
 .shellSide .demo li[aria-current] button { color: var(--text); }
