@@ -1,4 +1,4 @@
-// 진행 예시: the deck's six-step guide (deck p7, data/runtime/deck_ui.js) played on the live screen.
+// 진행 예시: the deck's 플레이 순서 (deck p7, steps 1-4) and two more steps (data/runtime/deck_ui.js), played on the live screen.
 // The right panel says what to do, what to look for and what to press now; a gold ring marks that one place. Nothing is blocked.
 // Every task is judged by the game's state, so any way of getting there (button, land, back) keeps it in step.
 //   no:    deck step.  say: what to press.  at: the ring's place.
@@ -74,7 +74,7 @@ document.body.append(tourRing, tourGauge, tourHand);
 
 // --- right panel
 const demoPanel = document.querySelector('.demo');
-demoPanel.innerHTML = `<h2>따라 해 보기</h2><p class="demoLead">금빛 테두리를 누르면 6단계까지 이어집니다.</p><ol>${
+demoPanel.innerHTML = `<h2>플레이 순서</h2><p class="demoLead">금빛 테두리를 누르면 6단계까지 이어집니다.</p><ol>${
   deckDemo.map(({no, text}) => `<li data-step="${no}"><button type="button" data-demo="${no}" aria-label="${no}단계부터 보기"><b>${no}</b><span>${
     text.split('\n').map(line => `<span>${line}</span>`).join('')}</span></button>${
     no === 5 ? '<p class="demoNote">시연용: 성소가 재건되는 결과로 정해 둠</p>' : ''}<p class="demoDo" aria-live="polite" hidden></p></li>`).join('')}</ol><h3>더 보면 좋은 것</h3><div class="demoMore">${

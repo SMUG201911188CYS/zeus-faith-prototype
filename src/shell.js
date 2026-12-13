@@ -41,7 +41,7 @@ const caseGroups = [
 function buildShell() {
   const bar = document.createElement('header');
   bar.className = 'shellBar';
-  bar.innerHTML = `<h1>신앙 인터랙티브 목업 <span>v0.4</span></h1>
+  bar.innerHTML = `<h1>신앙 인터랙티브 목업 <span>v0.5</span></h1>
     <div class="shellModes" role="group" aria-label="모드"><button type="button" data-mode-button="play" aria-pressed="true">동작</button><button type="button" data-mode-button="explain" aria-pressed="false">설명</button></div>
     <div class="shellTools"><button type="button" data-tool="data">데이터</button>
     <button type="button" data-tool="reload">처음부터</button></div>`;
