@@ -2,25 +2,25 @@
  {
   "ResourceID": "card_1",
   "ResourceType": "Image",
-  "Path": "art/regions-v1.png#0",
+  "Path": "art/regions-v1.webp#0",
   "Description": "v48 지역 카드 그림 왼쪽"
  },
  {
   "ResourceID": "card_2",
   "ResourceType": "Image",
-  "Path": "art/regions-v1.png#50",
+  "Path": "art/regions-v1.webp#50",
   "Description": "v48 지역 카드 그림 가운데"
  },
  {
   "ResourceID": "card_3",
   "ResourceType": "Image",
-  "Path": "art/regions-v1.png#100",
+  "Path": "art/regions-v1.webp#100",
   "Description": "v48 지역 카드 그림 오른쪽"
  },
  {
   "ResourceID": "board",
   "ResourceType": "Image",
-  "Path": "art/map.png",
+  "Path": "art/map.webp",
   "Description": "v48 보드 바탕 그림"
  },
  {

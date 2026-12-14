@@ -10,7 +10,7 @@
   width: 372px; height: 704px; font: inherit; text-align: center;
 }
 .regionCard .painting {
-  background-image: url("art/regions-v1.png");
+  background-image: url("art/regions-v1.webp");
   filter: sepia(.35) saturate(.76) brightness(.87);
 }
 .regionCard .cardName { left: 0; right: 0; top: 63px; }

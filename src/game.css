@@ -44,9 +44,9 @@
 .atlasPaper,.boardCloseup .atlasPaper{filter:brightness(.77) saturate(.92)}
 .parchment{background:linear-gradient(90deg,#101011 0%,#242321 2%,#1b1a19 4%,#191817 33%,#1b1a19 75%,#1b1b1a 96%,#121213 99%,#101012)}
 .parchment:after{opacity:.19}
-.scrollArt{height:251px;background:url("art/regions.png") left 80%/300% auto no-repeat;opacity:.48;mask-image:linear-gradient(180deg,transparent,#0009 28%,#000 85%,#000c)}
+.scrollArt{height:251px;background:url("art/regions.webp") left 80%/300% auto no-repeat;opacity:.48;mask-image:linear-gradient(180deg,transparent,#0009 28%,#000 85%,#000c)}
 .scrollHead{background:linear-gradient(90deg,#15141375,transparent 6%,transparent 92%,#0d0b0a85),linear-gradient(#181615,#302b25 10%,#4b4035 30%,#423a32 47%,#302b27 77%,#161415 99%);}
-.boardBG:after,.listBG:after{background-image:linear-gradient(0deg,#090a0ed9,transparent 31%,transparent 73%,#0c0d10ad),url("art/grain.png"),url("art/regions.png");background-position:center,center,0% 65%;background-size:100% 100%,auto,300% auto;opacity:.13;filter:saturate(.22)}
+.boardBG:after,.listBG:after{background-image:linear-gradient(0deg,#090a0ed9,transparent 31%,transparent 73%,#0c0d10ad),url("art/grain.png"),url("art/regions.webp");background-position:center,center,0% 65%;background-size:100% 100%,auto,300% auto;opacity:.13;filter:saturate(.22)}
 .cardScore{background:url("art/score.svg") center top/100% auto no-repeat;opacity:.32;height:185px;mask-image:linear-gradient(105deg,#0008,#0009 58%,#0002),linear-gradient(180deg,#000,#0008 55%,transparent);mask-composite:intersect}
 .faithMenu{font-size:12.7px;font-weight:400;gap:1px;letter-spacing:-.6px}
 

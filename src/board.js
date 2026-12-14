@@ -157,7 +157,7 @@ function boardPanel(variant, cells, faith) {
       stroke="white" fill="none" stroke-width="2.65" stroke-linecap="round"/></mask>` : '';
   const marks = connection === 'B' ? '' : pairs.map(linkArt).join('');
   const shrine = shrineLayers(edges, faith.restored);
-  return `<div class="atlas" data-layout="board"><img class="atlasPaper" src="${resource(faithRow(activeRegion).BoardImageResource)}" alt=""><img class="atlasInner" src="art/parchment-flat.png" alt="">
+  return `<div class="atlas" data-layout="board"><img class="atlasPaper" src="${resource(faithRow(activeRegion).BoardImageResource)}" alt=""><img class="atlasInner" src="art/parchment-flat.webp" alt="">
     <svg class="hexboard" viewBox="0 0 1000 630" xmlns="http://www.w3.org/2000/svg" data-variant="${variant}">
       <defs>${materialPatterns()}${meltMask}<linearGradient id="wetMix"><stop offset=".22" stop-color="black"/><stop offset=".78" stop-color="white"/></linearGradient>
         <linearGradient id="paperBreak"><stop stop-color="#e1c698" stop-opacity="0"/><stop offset=".38" stop-color="#e1c698" stop-opacity=".9"/><stop offset=".62" stop-color="#e1c698" stop-opacity=".9"/><stop offset="1" stop-color="#e1c698" stop-opacity="0"/></linearGradient>
